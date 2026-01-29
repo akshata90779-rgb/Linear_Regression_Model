@@ -28,8 +28,6 @@ In healthcare screening, it is more important to flag potential heart disease ca
 # Key Takeaway
 The model is designed to support early screening, not final diagnosis, by identifying most patients who may be at risk.
 
----
-
 # Final Notes
 - Medical data is noisy and unpredictable.
 - Model performance must be interpreted in context.
