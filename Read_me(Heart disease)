@@ -1,0 +1,36 @@
+# Heart Disease Prediction
+
+# What This Task Is About
+This task aims to identify patients who may have heart disease based on available medical features.
+
+# Challenge in the Data
+The dataset is heavily imbalanced:
+- Healthy patients: 228
+- Patients with heart disease: 6
+
+This makes it easy for models to favor healthy predictions and miss high-risk patients.
+
+# Modeling Decision
+- Class weights were set to `balanced` so that heart disease cases are not ignored during training.
+
+# How the Model Was Evaluated
+Instead of focusing only on accuracy, the model prioritizes *Recall*.
+
+| Metric | Result |
+|------|------|
+| Accuracy | 76% |
+| Precision | 8% |
+| Recall | 83% |
+
+# Why This Matters
+In healthcare screening, it is more important to flag potential heart disease cases (even with some false alarms) than to miss someone who needs further medical attention.
+
+# Key Takeaway
+The model is designed to support early screening, not final diagnosis, by identifying most patients who may be at risk.
+
+---
+
+# Final Notes
+- Medical data is noisy and unpredictable.
+- Model performance must be interpreted in context.
+- This project focuses on practical, responsible data science decisions.

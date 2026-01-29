@@ -1,0 +1,1170 @@
+id,gender,age,hypertension,heart_disease,ever_married,work_type,Residence_type,avg_glucose_level,bmi,smoking_status,ID
+60182,Female,49,0,0,Yes,Private,Urban,171.23,28.89323691,smokes,IqHswIYCB2
+53882,Male,74,1,1,Yes,Private,Rural,70.09,28.89323691,never smoked,PZ3mWrtUzH
+10434,Female,69,0,0,No,Private,Urban,94.39,28.89323691,never smoked,ILfAXiKnr0
+5317,Female,79,0,1,Yes,Private,Urban,214.09,28.89323691,never smoked,XcudEqpRvE
+58202,Female,50,1,0,Yes,Self-employed,Rural,167.41,28.89323691,never smoked,sQWQq61EIP
+27458,Female,60,0,0,No,Private,Urban,89.22,28.89323691,never smoked,RynoXwHjj3
+68794,Female,79,0,0,Yes,Self-employed,Urban,228.7,28.89323691,never smoked,rQReKiCcQz
+64778,Male,82,0,1,Yes,Private,Rural,208.3,28.89323691,Unknown,B0nWSlnuju
+70822,Male,80,0,0,Yes,Self-employed,Rural,104.12,28.89323691,never smoked,exrj1hF2ie
+54827,Male,69,0,1,Yes,Self-employed,Urban,195.23,28.89323691,smokes,8NzVaXRPpF
+69160,Male,59,0,0,Yes,Private,Rural,211.78,28.89323691,formerly smoked,amssYBzvHS
+39373,Female,82,1,0,Yes,Self-employed,Urban,196.92,28.89323691,never smoked,lSRzNSyCro
+4651,Male,78,0,0,Yes,Private,Rural,78.03,28.89323691,formerly smoked,c2hKR043d1
+1261,Male,54,0,0,Yes,Private,Urban,71.22,28.89323691,never smoked,gN6PFck1ic
+61960,Male,82,0,1,Yes,Private,Urban,144.9,28.89323691,smokes,X7fqUVbkWV
+8752,Female,63,0,0,Yes,Govt_job,Urban,197.54,28.89323691,never smoked,8IMUHVHRH6
+38829,Female,82,0,0,Yes,Private,Rural,59.32,28.89323691,never smoked,B3iT4KfdoY
+19557,Female,45,0,0,Yes,Private,Rural,93.72,28.89323691,formerly smoked,Ejs9hUcgOc
+17013,Male,78,1,0,No,Private,Urban,113.01,28.89323691,never smoked,dYmMlg2m6g
+2326,Female,67,1,0,Yes,Private,Rural,179.12,28.89323691,formerly smoked,Vfh07DFJdO
+19773,Female,52,0,0,Yes,Private,Rural,96.59,28.89323691,never smoked,XnHUgl8cBG
+45805,Female,51,0,0,Yes,Private,Urban,165.31,28.89323691,never smoked,AEROJOaXWi
+32399,Male,54,0,0,Yes,Private,Rural,96.97,28.89323691,smokes,6YIMxRJpXm
+51169,Male,81,0,0,Yes,Private,Urban,72.81,28.89323691,never smoked,Lq8vIYU40Q
+4639,Female,69,0,0,Yes,Govt_job,Urban,82.81,28.89323691,never smoked,dScKI2cTlY
+7547,Male,74,0,0,Yes,Private,Urban,72.96,28.89323691,smokes,qFJvkujg9H
+13491,Male,80,0,0,Yes,Private,Rural,259.63,28.89323691,smokes,m3zaPuRm9T
+69551,Male,69,1,0,No,Private,Rural,182.99,28.89323691,never smoked,Qo4rOxpzzt
+20387,Female,68,1,0,Yes,Self-employed,Rural,206.09,28.89323691,never smoked,17m2hiOgHL
+30683,Female,75,0,0,Yes,Private,Rural,199.2,28.89323691,Unknown,aRK7hxtWia
+20439,Male,82,0,1,Yes,Govt_job,Rural,103.68,28.89323691,never smoked,HbBZjDapuh
+17308,Female,72,1,0,Yes,Private,Urban,221.79,28.89323691,never smoked,hHFgUMplka
+41241,Male,65,0,0,Yes,Self-employed,Urban,68.43,28.89323691,formerly smoked,amZDaeHYta
+72081,Female,57,1,0,Yes,Govt_job,Rural,67.41,28.89323691,never smoked,WdvdvTytJ1
+46703,Male,68,0,1,Yes,Private,Urban,223.83,28.89323691,formerly smoked,jXT3azxuJN
+43054,Female,50,0,0,Yes,Private,Rural,102.16,28.89323691,smokes,9zp7X19bFD
+34567,Female,81,1,0,Yes,Self-employed,Rural,74.02,28.89323691,never smoked,znGh8EJYnQ
+16590,Male,71,0,1,Yes,Private,Urban,81.76,28.89323691,smokes,S2CrGxTEWe
+20426,Female,78,1,0,No,Private,Urban,203.87,28.89323691,never smoked,wH99vxRzsu
+210,Male,81,0,0,Yes,Self-employed,Rural,91.54,28.89323691,never smoked,yN0LwTGqPO
+62466,Female,80,0,0,Yes,Private,Urban,64.44,28.89323691,never smoked,hPsbYMfHMa
+66955,Male,61,0,1,Yes,Private,Urban,209.86,28.89323691,Unknown,B9jVN8LjQF
+24905,Female,65,0,0,Yes,Private,Urban,205.77,28.89323691,formerly smoked,o71XmPsEb8
+58267,Male,70,1,0,Yes,Private,Rural,242.52,28.89323691,formerly smoked,Iw10qidFK7
+18937,Male,79,0,0,Yes,Private,Rural,114.77,28.89323691,formerly smoked,rCnlrXa2RU
+8580,Female,77,0,0,Yes,Self-employed,Rural,90,28.89323691,never smoked,OMWg4YVGWX
+62439,Female,51,0,0,Yes,Govt_job,Rural,103.43,28.89323691,formerly smoked,mr6YfK22ur
+2390,Male,78,0,0,Yes,Self-employed,Urban,116.1,28.89323691,never smoked,u77hATK4n6
+25904,Female,76,1,1,Yes,Self-employed,Urban,199.86,28.89323691,smokes,5UtB4zynrL
+31421,Male,73,0,1,Yes,Govt_job,Rural,219.73,28.89323691,never smoked,YRvamMIanT
+20463,Male,81,1,1,Yes,Private,Urban,250.89,28.89323691,smokes,rVadk5mHEh
+54724,Female,81,0,0,No,Govt_job,Urban,70.3,28.89323691,smokes,VEteRfKdpu
+31154,Female,39,0,0,Yes,Self-employed,Urban,97.76,28.89323691,smokes,29V28z5zHo
+1836,Female,51,1,0,Yes,Private,Urban,88.2,28.89323691,never smoked,nXlp75RCrm
+32257,Female,47,0,0,Yes,Private,Urban,210.95,28.89323691,Unknown,p7UuVaLn15
+41413,Female,75,0,1,Yes,Self-employed,Rural,243.53,28.89323691,never smoked,DFxRQgbeWW
+15266,Female,32,0,0,Yes,Private,Rural,77.67,28.89323691,smokes,BXs1nHPziD
+47175,Female,49,0,0,Yes,Private,Rural,60.22,28.89323691,smokes,Apa7mMalqx
+4057,Male,71,0,0,Yes,Private,Urban,198.21,28.89323691,formerly smoked,M3JYc2x5Mg
+36811,Female,23,0,0,No,Private,Urban,94.09,28.89323691,never smoked,Ohr60fzEam
+71379,Female,45,0,0,Yes,Govt_job,Urban,113.63,28.89323691,smokes,fjSJ0JB7tU
+58261,Female,66,0,0,Yes,Private,Rural,141.24,28.89323691,never smoked,8Axzaeq46H
+28526,Male,69,0,0,Yes,Self-employed,Rural,203.04,28.89323691,never smoked,ftKqr3Ym4C
+45538,Female,43,0,0,Yes,Self-employed,Rural,115.22,28.89323691,Unknown,TJwbzQlfaK
+68249,Female,27,0,0,Yes,Private,Rural,85.6,28.89323691,Unknown,CTNvWWKJNo
+39038,Male,11,0,0,No,children,Rural,79.03,28.89323691,Unknown,K9Js8TaYyo
+21130,Male,33,0,0,Yes,Self-employed,Urban,229.92,28.89323691,smokes,2X1pTXqOCo
+1703,Female,52,0,0,Yes,Private,Urban,82.24,28.89323691,formerly smoked,Akw489p21k
+16934,Female,51,0,0,Yes,Self-employed,Rural,89.84,28.89323691,Unknown,mtsAxN8nGG
+32689,Female,48,0,0,Yes,Private,Urban,84.38,28.89323691,Unknown,7Oq8jxULTy
+40840,Female,49,0,0,Yes,Private,Rural,138.16,28.89323691,never smoked,27kNrpEifp
+38805,Female,37,0,0,Yes,Private,Rural,75.18,28.89323691,formerly smoked,32O3JRkb7K
+1506,Female,48,0,0,No,Govt_job,Urban,101.41,28.89323691,smokes,CBigBXimaH
+4630,Female,60,0,0,Yes,Private,Rural,66.42,28.89323691,never smoked,Y5g98XdjOc
+21284,Female,32,0,0,Yes,Private,Urban,98.09,28.89323691,smokes,3My1rDgTfY
+66333,Male,52,0,0,Yes,Self-employed,Urban,78.4,28.89323691,never smoked,Tpb1AQRWSe
+46785,Female,29,0,0,Yes,Private,Urban,63.69,28.89323691,smokes,gAVytPnahL
+7559,Female,0.64,0,0,No,children,Urban,83.82,28.89323691,Unknown,OahsTPlKjn
+58282,Female,53,0,0,Yes,Govt_job,Rural,64.4,28.89323691,smokes,FWlWFKjP2i
+22706,Female,0.88,0,0,No,children,Rural,88.11,28.89323691,Unknown,ZQDUsJFWwh
+28637,Female,14,0,0,No,children,Rural,72.36,28.89323691,Unknown,i2s6g0uttL
+22537,Male,5,0,0,No,children,Rural,85.84,28.89323691,Unknown,5XhR9jLDuB
+5708,Female,20,0,0,No,Private,Urban,91.6,28.89323691,never smoked,ALSuhqzNAR
+55810,Female,61,0,0,Yes,Self-employed,Rural,93.48,28.89323691,Unknown,l37ppD2G2T
+37031,Female,78,0,1,Yes,Govt_job,Urban,70.21,28.89323691,never smoked,VP8Ux6gIdU
+34608,Male,57,0,0,Yes,Private,Rural,86.67,28.89323691,Unknown,mnEsTaEfWx
+27029,Female,3,0,0,No,children,Urban,73.2,28.89323691,Unknown,IIaWrinoVm
+45719,Female,22,0,0,No,Private,Rural,82,28.89323691,never smoked,yEqDOONNVE
+55351,Male,63,0,0,Yes,Private,Urban,90.07,28.89323691,Unknown,sRrFXX1U4l
+20546,Female,68,0,0,Yes,Private,Urban,79.58,28.89323691,never smoked,kaN5rIqMou
+6107,Female,5,0,0,No,children,Urban,77.88,28.89323691,Unknown,zSuMi0Xyx5
+38119,Male,64,0,0,Yes,Govt_job,Urban,94.48,28.89323691,never smoked,QDpzazQdRM
+22091,Female,62,0,0,Yes,Self-employed,Urban,180.63,28.89323691,formerly smoked,DRLZdafua3
+5010,Female,2,0,0,No,children,Rural,92.48,28.89323691,Unknown,xKGmJMZnNz
+67177,Male,53,0,0,Yes,Private,Rural,116.66,28.89323691,formerly smoked,njNdsb2iaW
+17291,Female,63,1,0,Yes,Self-employed,Rural,227.1,28.89323691,Unknown,lVsO4hppVQ
+48368,Female,65,0,0,Yes,Self-employed,Rural,104.21,28.89323691,never smoked,wtKJPCUcft
+31830,Male,59,0,0,Yes,Self-employed,Urban,86.46,28.89323691,Unknown,Fkj4fR7sTF
+66196,Male,75,0,1,No,Private,Rural,201.76,28.89323691,formerly smoked,nn6syoZV0O
+35846,Female,43,1,0,No,Self-employed,Rural,217.3,28.89323691,never smoked,Q33yK7gurz
+5835,Male,68,0,0,Yes,Private,Urban,92.21,28.89323691,Unknown,IH54MwhkjP
+11838,Female,43,0,0,Yes,Govt_job,Rural,70.08,28.89323691,never smoked,d0MaAFu6o5
+9179,Female,32,0,0,No,Private,Urban,74.2,28.89323691,smokes,mCEeoyaCKc
+38165,Female,81,0,0,No,Private,Rural,69.01,28.89323691,never smoked,mYVQWFTxeq
+63050,Male,25,0,0,No,Private,Rural,96.17,28.89323691,Unknown,6wcpFOAE2l
+3009,Female,53,0,0,Yes,Self-employed,Rural,96.88,28.89323691,Unknown,O1c0li0q0L
+41523,Male,9,0,0,No,children,Rural,94.59,28.89323691,Unknown,O6xzakw0tc
+53910,Female,48,0,0,Yes,Self-employed,Rural,132.08,28.89323691,smokes,1gvLUet3rR
+67548,Female,31,0,0,Yes,Private,Urban,98.99,28.89323691,never smoked,DD4V6wEXMP
+54375,Male,5,0,0,No,children,Rural,122.19,28.89323691,Unknown,LSV83LOi40
+6072,Female,57,0,0,Yes,Private,Urban,94.18,28.89323691,never smoked,LgDVhU4ubC
+71238,Male,52,1,0,Yes,Private,Rural,74.64,28.89323691,smokes,6xBADyXQQ3
+17242,Male,67,0,0,Yes,Self-employed,Urban,68.52,28.89323691,never smoked,3jKjW2ZwBB
+26028,Male,51,0,0,Yes,Private,Urban,98.41,28.89323691,never smoked,K7vwaYdXWh
+14712,Male,57,0,0,Yes,Private,Urban,89.44,28.89323691,never smoked,8J20uPVANT
+42359,Male,9,0,0,No,children,Urban,122.22,28.89323691,Unknown,pEvyKpyQoQ
+34641,Male,40,0,0,No,Private,Rural,100.35,28.89323691,never smoked,tFni2JBI9G
+13129,Female,55,0,0,Yes,Self-employed,Rural,76.2,28.89323691,never smoked,2tL0ylKqTI
+44912,Male,12,0,0,No,children,Urban,67.06,28.89323691,Unknown,AU839CU2J9
+59829,Male,67,0,1,Yes,Private,Urban,144.1,28.89323691,never smoked,fd2QoGaER3
+39399,Female,32,0,0,No,Self-employed,Urban,65.3,28.89323691,never smoked,76bZZHYnUl
+40448,Male,54,0,0,Yes,Private,Urban,81.26,28.89323691,formerly smoked,aU6WqYRb6g
+58007,Female,36,0,0,Yes,Private,Urban,87.88,28.89323691,smokes,ACocom6e9N
+67744,Female,23,0,0,No,Private,Urban,74.46,28.89323691,formerly smoked,o8nbJbG16M
+32437,Female,54,0,0,Yes,Self-employed,Urban,107.47,28.89323691,formerly smoked,wxmoHoZttv
+68245,Female,26,0,0,Yes,Private,Rural,59.17,28.89323691,Unknown,16Fxm6jcfE
+55709,Female,47,0,0,Yes,Self-employed,Urban,141.23,28.89323691,never smoked,57uHK3vT1r
+59807,Female,30,0,0,Yes,Private,Urban,59.82,28.89323691,never smoked,e6354KqC8i
+52063,Female,53,0,0,Yes,Self-employed,Urban,71.15,28.89323691,formerly smoked,UXTHdFAC3h
+40639,Female,1.08,0,0,No,children,Rural,60.53,28.89323691,Unknown,cdqbjrxeeC
+33552,Male,31,0,0,Yes,Private,Rural,114.32,28.89323691,smokes,qvanlTBYos
+65130,Male,40,0,0,Yes,Private,Rural,144.48,28.89323691,smokes,yuyoCXNXrh
+64849,Female,42,0,0,Yes,Private,Urban,92.2,28.89323691,Unknown,WU2WQKH9GJ
+46218,Female,51,0,0,Yes,Self-employed,Urban,111.15,28.89323691,smokes,nqZVD8Hyx1
+3130,Female,56,0,0,Yes,Private,Rural,112.43,28.89323691,never smoked,uxx4t5NeAy
+63693,Male,37,0,0,No,Private,Urban,67.39,28.89323691,Unknown,1V22v6mDsU
+23650,Male,15,0,0,No,children,Rural,85.06,28.89323691,never smoked,FMMYm4S35n
+7291,Female,58,0,0,No,Private,Urban,82.01,28.89323691,formerly smoked,VIsDFpY4bZ
+12662,Male,74,1,0,Yes,Self-employed,Urban,112.54,28.89323691,formerly smoked,bGbx5g19H1
+43174,Female,56,0,0,Yes,Private,Urban,63.71,28.89323691,formerly smoked,hft1PcjWBi
+72823,Female,79,0,0,Yes,Private,Urban,70.35,28.89323691,formerly smoked,8U80ABWruV
+21117,Female,36,0,0,No,Self-employed,Rural,77.12,28.89323691,never smoked,xGIpPJu7hE
+50491,Male,78,0,0,Yes,Self-employed,Urban,55.32,28.89323691,smokes,Wpv8J36kjB
+61013,Male,52,0,0,No,Private,Rural,69.37,28.89323691,Unknown,J3R7dPXoR6
+12738,Male,56,0,0,Yes,Private,Rural,81.18,28.89323691,never smoked,b7sqSTih0S
+31145,Female,17,0,0,No,Private,Urban,67.81,28.89323691,never smoked,QKYT3d8Zmc
+54338,Female,58,0,0,Yes,Govt_job,Rural,77.46,28.89323691,never smoked,TJ4e4qHqjd
+22870,Male,12,0,0,No,children,Urban,76.26,28.89323691,never smoked,5TW6F5enIj
+10255,Male,25,0,0,Yes,Private,Rural,92.14,28.89323691,Unknown,vzeaXUrjVo
+28848,Male,28,0,0,No,Private,Urban,94.26,28.89323691,Unknown,qtzwgVXnuQ
+7745,Female,35,0,0,Yes,Private,Urban,109.03,28.89323691,formerly smoked,RmUSEGl7a5
+20541,Female,52,1,0,Yes,Private,Rural,81.03,28.89323691,never smoked,U8wkuAKcHl
+15553,Female,45,0,0,Yes,Private,Rural,89.21,28.89323691,formerly smoked,t639Lg4JPQ
+14391,Female,30,0,0,Yes,Private,Rural,89.63,28.89323691,smokes,i9hn49A599
+38184,Female,79,1,0,Yes,Private,Rural,99.47,28.89323691,never smoked,2TFxMv9Lus
+41673,Female,45,0,0,Yes,Private,Rural,80.93,28.89323691,never smoked,woiYEoKfOB
+49086,Female,23,0,0,No,Private,Urban,60.5,28.89323691,formerly smoked,o9d3ONMXAj
+47523,Female,37,0,0,No,Self-employed,Rural,134.39,28.89323691,formerly smoked,lQfkiBssbv
+51422,Female,70,1,0,Yes,Private,Rural,113.64,28.89323691,formerly smoked,I4US12BGWP
+60665,Male,29,0,0,No,Private,Urban,59.26,28.89323691,smokes,33T2kcUIvo
+13365,Male,50,0,0,Yes,Private,Rural,77.65,28.89323691,smokes,WW5zIQyQ0g
+60983,Male,70,0,0,Yes,Private,Urban,64.41,28.89323691,smokes,ETjyrXsAhl
+16575,Male,17,0,0,No,Private,Rural,94.92,28.89323691,never smoked,z3gCv1xgSZ
+3325,Male,30,0,0,Yes,Self-employed,Rural,95.01,28.89323691,smokes,wO0uipXAlk
+26235,Male,23,0,0,No,Private,Rural,96.78,28.89323691,smokes,aCuIw77T32
+58227,Female,64,0,0,Yes,Govt_job,Rural,62.41,28.89323691,never smoked,B6tX97FgkY
+34612,Male,55,0,0,Yes,Govt_job,Rural,65.12,28.89323691,never smoked,8L4VmVnCo5
+33585,Female,64,0,0,Yes,Private,Rural,250.2,28.89323691,Unknown,gap7gHbK3V
+49785,Female,18,0,0,No,Private,Rural,128.97,28.89323691,Unknown,xzvPzuR0XO
+6886,Male,19,0,0,No,Private,Rural,84.31,28.89323691,never smoked,89ZB0fRGph
+38609,Male,47,0,0,Yes,Govt_job,Rural,74.8,28.89323691,never smoked,rowoOdZFFU
+18888,Female,20,0,0,Yes,Private,Urban,79.08,28.89323691,never smoked,xM62TNj3Og
+62382,Male,82,0,0,Yes,Private,Urban,105.77,28.89323691,Unknown,djGwaRn0EH
+59521,Male,33,0,0,Yes,Private,Rural,74.88,28.89323691,smokes,lMw202aYI4
+55386,Male,42,0,0,Yes,Private,Rural,123.15,28.89323691,smokes,JRquQqCspM
+24665,Female,64,1,0,Yes,Private,Rural,93.99,28.89323691,formerly smoked,XitH6udeUs
+7387,Female,59,1,0,Yes,Private,Rural,92.04,28.89323691,never smoked,nxPww96F08
+60777,Female,31,0,0,Yes,Govt_job,Rural,103.55,28.89323691,formerly smoked,gDMXw1GFad
+46683,Female,25,0,0,No,Private,Urban,122.01,28.89323691,smokes,2J0lbyDI7E
+4970,Male,79,0,0,Yes,Self-employed,Rural,112.64,28.89323691,formerly smoked,ZD1rWigwq2
+18616,Female,41,0,0,Yes,Private,Urban,82.2,28.89323691,Unknown,Eml2P4P2v4
+99,Female,31,0,0,No,Private,Urban,108.89,28.89323691,Unknown,KuR3WX7xd7
+23016,Male,55,0,0,Yes,Private,Rural,86.6,28.89323691,never smoked,P3lN586OIv
+18412,Male,41,0,0,Yes,Private,Rural,82.32,28.89323691,Unknown,uqZlkwoEBq
+37545,Male,41,0,0,No,Govt_job,Urban,106.98,28.89323691,never smoked,DipABz47Gy
+10324,Female,5,0,0,No,children,Urban,93.88,28.89323691,Unknown,Dj15GMRBsn
+66220,Male,53,0,0,Yes,Private,Urban,126.35,28.89323691,never smoked,cKRGbTgUqS
+53695,Male,70,0,0,Yes,Govt_job,Urban,81.59,28.89323691,never smoked,Nsv4G6Iewb
+32352,Female,31,0,0,Yes,Govt_job,Rural,104.55,28.89323691,never smoked,5MvqZFSF7Z
+33410,Female,39,0,0,No,Govt_job,Urban,79.44,28.89323691,never smoked,86dHdhcEOh
+2543,Female,19,0,0,Yes,Private,Rural,90.42,28.89323691,never smoked,MNdv0Yx4Ex
+45289,Female,9,0,0,No,children,Urban,109.32,28.89323691,Unknown,xkAQLJaYIk
+10792,Female,23,0,0,No,Private,Rural,79.13,28.89323691,formerly smoked,IrhVJ5HErN
+19153,Female,19,0,0,No,Self-employed,Urban,84.06,28.89323691,never smoked,9F505CRqLo
+47876,Male,1,0,0,No,children,Rural,89.3,28.89323691,Unknown,0uZmALwjS8
+25283,Female,48,0,0,Yes,Private,Urban,69.21,28.89323691,never smoked,pIYOULCi1V
+12270,Male,71,0,0,Yes,Govt_job,Rural,186.45,28.89323691,never smoked,Zs2JDvSBMV
+50826,Female,53,0,0,Yes,Govt_job,Rural,189.49,28.89323691,Unknown,77kwXnJ7UV
+41537,Female,17,0,0,No,Private,Rural,62.49,28.89323691,never smoked,jQZxtYGDep
+40970,Male,43,0,0,Yes,Private,Urban,135.75,28.89323691,smokes,H1w6tPFeVl
+63058,Female,77,0,1,Yes,Private,Rural,183.1,28.89323691,never smoked,2DUalhjj4g
+28024,Male,49,0,0,Yes,Private,Rural,102.47,28.89323691,formerly smoked,u1jDZofeys
+17245,Female,28,0,0,Yes,Private,Rural,87.01,28.89323691,never smoked,gR9UdLKpO0
+19742,Female,37,0,0,Yes,Private,Urban,106.35,28.89323691,never smoked,rdSpSIFfq1
+61742,Male,26,0,0,No,Private,Urban,103.61,28.89323691,never smoked,Y1EwfDjtuN
+4808,Female,71,0,0,Yes,Self-employed,Urban,91.35,28.89323691,formerly smoked,NcPXZXze4x
+13571,Male,58,0,0,Yes,Govt_job,Urban,194.04,28.89323691,never smoked,Uoobeq1fC9
+55721,Male,62,0,1,Yes,Self-employed,Urban,56.31,28.89323691,formerly smoked,DYeBdn5olu
+42482,Female,4,0,0,No,children,Urban,62.61,28.89323691,Unknown,X1fLpyUVCH
+48755,Male,27,0,0,Yes,Private,Rural,104.48,28.89323691,smokes,Aj4YBvNUKc
+62716,Female,59,0,0,Yes,Self-employed,Urban,81.64,28.89323691,Unknown,Qdgn5j1tUI
+14924,Male,48,0,0,Yes,Private,Urban,72.36,28.89323691,smokes,BAod1bv40T
+47950,Female,49,0,0,Yes,Self-employed,Urban,59.76,28.89323691,Unknown,GXKab3Q7F4
+9262,Female,31,0,0,Yes,Private,Rural,76.26,28.89323691,never smoked,J9QSL7epnc
+36638,Male,64,0,0,Yes,Private,Urban,86.05,28.89323691,Unknown,sXnZb0O4Wn
+19681,Female,74,0,0,Yes,Self-employed,Urban,99.21,28.89323691,never smoked,Dtecdrf9at
+25287,Male,54,0,0,Yes,Private,Urban,92.95,28.89323691,never smoked,XeoiFJtF44
+16556,Male,13,0,0,No,Never_worked,Rural,111.48,28.89323691,Unknown,NT7OOUAyou
+35222,Female,75,0,0,Yes,Private,Urban,86.4,28.89323691,never smoked,IEncIzfEen
+62709,Female,47,0,0,Yes,Private,Rural,204.63,28.89323691,never smoked,VyIEsEPsy7
+59684,Female,3,0,0,No,children,Urban,65.15,28.89323691,Unknown,SwDyfp4wgi
+10538,Male,75,1,1,Yes,Self-employed,Urban,195.03,28.89323691,formerly smoked,nGZtcNYXbJ
+19101,Female,16,0,0,No,Private,Urban,87.98,28.89323691,never smoked,uv1RqWx6UC
+54747,Male,0.88,0,0,No,children,Rural,157.57,28.89323691,Unknown,sC2SyHGeqz
+6090,Male,19,0,0,Yes,Private,Urban,99.14,28.89323691,never smoked,fP62UnLjuM
+46323,Female,2,0,0,No,children,Rural,165.11,28.89323691,Unknown,kjR8TgcoQY
+42786,Male,82,0,1,Yes,Self-employed,Rural,72.93,28.89323691,formerly smoked,v4HEEQkkAJ
+61715,Male,55,0,0,Yes,Private,Rural,56.42,28.89323691,never smoked,cPnXWHmoEc
+2454,Male,4,0,0,No,children,Rural,89.11,28.89323691,Unknown,9DsQgAHEpJ
+62668,Female,51,0,0,Yes,Self-employed,Urban,143.15,28.89323691,formerly smoked,Glrgxav7fS
+38303,Female,66,0,0,Yes,Self-employed,Urban,142.12,28.89323691,never smoked,ysmfRlbKlV
+18805,Male,39,0,0,Yes,Private,Urban,95.44,28.89323691,never smoked,YlM27ME1O8
+23031,Male,82,0,0,Yes,Self-employed,Rural,85.29,28.89323691,never smoked,PQ0jgrneiZ
+69622,Female,8,0,0,No,children,Urban,65.32,28.89323691,Unknown,yQcBqimizO
+68344,Female,62,0,0,Yes,Private,Urban,82.38,28.89323691,formerly smoked,pl5Ge8rktc
+49279,Male,57,0,1,Yes,Private,Urban,76.5,28.89323691,formerly smoked,fQUErXNHCJ
+4842,Female,76,0,0,No,Self-employed,Urban,77.52,28.89323691,formerly smoked,kgrI5ZxrsR
+58203,Male,9,0,0,No,children,Urban,97.84,28.89323691,Unknown,uYQyEQgPPU
+5824,Male,61,0,0,Yes,Private,Rural,204.5,28.89323691,formerly smoked,Zb9bXfjLOs
+14178,Female,48,0,0,Yes,Private,Rural,195.16,28.89323691,Unknown,C7e4NnjI3K
+65429,Female,66,0,0,Yes,Govt_job,Rural,93.34,28.89323691,never smoked,EXlaqoslcM
+43146,Male,8,0,0,No,children,Urban,106.4,28.89323691,Unknown,U5UAENdGqh
+28669,Female,32,0,0,Yes,Private,Urban,84.63,28.89323691,Unknown,tEiUYPr5OK
+7250,Female,51,0,0,No,Private,Rural,87.77,28.89323691,Unknown,xKjkrssN23
+37888,Male,41,0,0,Yes,Private,Rural,92.49,28.89323691,Unknown,kQ9Z0GT0O2
+34326,Male,52,0,0,Yes,Private,Urban,229.2,28.89323691,formerly smoked,fqPUWhmzT0
+27323,Female,67,0,0,Yes,Self-employed,Urban,68.61,28.89323691,never smoked,NbkLmnMk7Q
+57854,Male,1.64,0,0,No,children,Urban,56.3,28.89323691,Unknown,2BqxBO0G00
+66321,Male,47,0,0,Yes,Govt_job,Urban,64.99,28.89323691,never smoked,0YwffXJ1KD
+65453,Female,56,1,0,Yes,Govt_job,Urban,82.44,28.89323691,smokes,GvZiNbswMg
+69224,Male,19,0,0,No,Private,Rural,96.84,28.89323691,formerly smoked,ixsTvsSZiP
+59940,Male,15,0,0,No,children,Urban,116.5,28.89323691,Unknown,PFJkRx9J83
+10370,Male,52,0,0,Yes,Govt_job,Urban,86.06,28.89323691,formerly smoked,Yvk9WL7nmS
+35231,Male,62,0,0,Yes,Govt_job,Urban,91.68,28.89323691,Unknown,9aOQUs1i4t
+32733,Female,28,0,0,Yes,Private,Rural,106.68,28.89323691,never smoked,GOneD3ONeD
+34728,Female,67,0,0,Yes,Private,Rural,82.31,28.89323691,never smoked,wHDBqRNBWi
+59275,Male,10,0,0,No,children,Rural,58.03,28.89323691,Unknown,o003feCF5G
+31517,Female,28,0,0,Yes,Private,Rural,95.52,28.89323691,never smoked,ovY4b2Yeqt
+45955,Female,45,0,0,Yes,Private,Urban,55.67,28.89323691,smokes,65PiXackFk
+3532,Female,71,0,0,Yes,Private,Urban,90.55,28.89323691,formerly smoked,WDKCNDouor
+53943,Female,3,0,0,No,children,Rural,111.21,28.89323691,Unknown,X1HMCg2uEi
+33622,Male,62,1,0,Yes,Private,Urban,211.49,28.89323691,Unknown,V1cRsse3wd
+39661,Male,18,0,0,Yes,Private,Rural,140.52,28.89323691,never smoked,Ouy7EedWf4
+20162,Female,80,0,0,Yes,Private,Rural,75.62,28.89323691,smokes,M88sJWGC1q
+30411,Female,40,0,0,No,Private,Rural,117.45,28.89323691,smokes,wLbAha8jd7
+8598,Female,35,0,0,Yes,Govt_job,Urban,82.39,28.89323691,never smoked,DMxGx1QDS7
+13602,Male,73,1,0,Yes,Self-employed,Rural,102.06,28.89323691,Unknown,O3e4f7g8xm
+26389,Female,2,0,0,No,children,Urban,120.85,28.89323691,Unknown,ImiY8cmEvQ
+16837,Male,62,1,0,Yes,Private,Rural,77.92,28.89323691,never smoked,4tauFUhBxM
+2750,Male,73,1,1,Yes,Self-employed,Rural,230.68,28.89323691,Unknown,W9Q6607oVb
+39518,Female,20,0,0,No,Private,Rural,78.94,28.89323691,never smoked,rB7DMJT9Tk
+38649,Female,23,0,0,No,Private,Rural,79.33,28.89323691,never smoked,ZzFlpVXbdB
+62783,Female,76,0,0,Yes,Private,Urban,198.02,28.89323691,Unknown,ZFEE4U1iGq
+39423,Female,32,0,0,Yes,Private,Rural,106.02,28.89323691,smokes,NQxP1XeqIx
+22566,Male,37,0,0,Yes,Private,Rural,74.58,28.89323691,Unknown,B87Glp43ZJ
+7055,Female,58,0,0,Yes,Private,Urban,80.92,28.89323691,Unknown,0Hrpl79goW
+69177,Female,79,0,0,Yes,Private,Rural,90.77,28.89323691,never smoked,kc3XkBYeFq
+72268,Male,68,0,0,Yes,Self-employed,Urban,61.36,28.89323691,formerly smoked,JjvnduRUrK
+51159,Female,32,0,0,No,Govt_job,Urban,68.98,28.89323691,formerly smoked,uGkwp7y1g4
+59147,Male,20,0,0,No,Private,Urban,96.2,28.89323691,never smoked,tBBJ206VPf
+44224,Male,15,0,0,No,Private,Rural,61.61,28.89323691,never smoked,wCH8ri9USd
+45554,Female,1.24,0,0,No,children,Urban,62.4,28.89323691,Unknown,j9WbnOQYCQ
+55744,Male,2,0,0,No,children,Urban,76.25,28.89323691,Unknown,oTDavybMkG
+5821,Female,50,0,0,Yes,Private,Rural,217.39,28.89323691,Unknown,OGa8SONfqK
+9696,Male,39,0,0,Yes,Private,Urban,102.77,28.89323691,smokes,tvQL8ZCXEo
+1164,Female,43,0,0,No,Private,Rural,101.75,28.89323691,smokes,SEsHZ9rwUR
+49412,Male,63,0,0,Yes,Govt_job,Urban,66.13,28.89323691,never smoked,YRApZdQVys
+16355,Male,20,0,0,No,Private,Urban,96.58,28.89323691,never smoked,QfGMkSqjNr
+43172,Female,60,0,0,Yes,Private,Urban,57.89,28.89323691,formerly smoked,FtapRvFsxe
+11882,Male,34,0,0,No,Private,Urban,94.15,28.89323691,never smoked,CsIPKoiMuC
+12618,Male,79,0,1,Yes,Self-employed,Urban,96.79,28.89323691,Unknown,faTzsjoQnU
+68003,Male,46,1,0,Yes,Private,Rural,73.72,28.89323691,smokes,DYmQZMOE1o
+59157,Male,73,1,0,Yes,Private,Urban,88.34,28.89323691,never smoked,I1JnEltr0m
+33526,Female,51,0,0,Yes,Self-employed,Rural,91.63,28.89323691,Unknown,Fk9RP8lltS
+55976,Male,5,0,0,No,children,Rural,145.71,28.89323691,Unknown,h0Bodfp1Yp
+27966,Female,61,0,0,Yes,Private,Urban,74.82,28.89323691,never smoked,S6cqaUMNqu
+17222,Male,55,1,0,Yes,Self-employed,Rural,82.81,28.89323691,never smoked,LqYQ5qnX17
+8951,Female,77,1,0,Yes,Self-employed,Urban,71.7,28.89323691,never smoked,zEuXefY8kR
+66310,Male,54,0,0,Yes,Self-employed,Rural,138.47,28.89323691,never smoked,kPssncqK2k
+47537,Female,17,0,0,No,Private,Rural,112.23,28.89323691,never smoked,UW93alToqg
+65849,Female,47,0,0,Yes,Private,Rural,121.43,28.89323691,never smoked,ByhPkX7DdH
+2275,Female,47,0,0,Yes,Private,Urban,112.09,28.89323691,smokes,yhxgGIhcvE
+38523,Female,65,0,0,No,Self-employed,Rural,86.33,28.89323691,never smoked,2nnMZZCdGK
+47357,Female,60,0,0,Yes,Private,Rural,62.78,28.89323691,Unknown,n3aICuXux7
+71062,Female,62,0,0,Yes,Private,Rural,126.99,28.89323691,formerly smoked,rKhCMkbKnn
+17398,Male,41,0,0,Yes,Private,Rural,101.79,28.89323691,Unknown,ldhCVM7szl
+20938,Female,61,0,0,Yes,Private,Rural,88.41,28.89323691,formerly smoked,pf0GexjxIs
+7806,Female,42,0,0,Yes,Private,Urban,158.89,28.89323691,smokes,KSgBg8Pn0Z
+13504,Female,10,0,0,No,children,Urban,112.34,28.89323691,Unknown,WXU2GYta5K
+51959,Male,12,0,0,No,children,Rural,81.74,28.89323691,Unknown,4hps9FzBet
+42703,Male,74,0,0,Yes,Self-employed,Urban,61.78,28.89323691,Unknown,YrHHxrAUEQ
+39258,Female,59,0,0,Yes,Self-employed,Urban,65.82,28.89323691,never smoked,KRcC0gvs9y
+48648,Female,55,0,0,Yes,Private,Urban,64.45,28.89323691,never smoked,NY4qYg3yUz
+48836,Female,14,0,0,No,children,Urban,91.85,28.89323691,never smoked,oYTmdrz6aL
+69259,Female,77,0,0,Yes,Private,Rural,100.85,28.89323691,smokes,jZHOMyzA5L
+72361,Female,37,0,0,Yes,Private,Urban,70.75,28.89323691,Unknown,WiX0909BDF
+40237,Female,11,0,0,No,children,Urban,73.66,28.89323691,never smoked,8Ko0h2umFo
+36523,Male,56,1,0,Yes,Private,Urban,102.37,28.89323691,never smoked,6dGeNZL5Yr
+1577,Female,17,0,0,No,Private,Urban,70.01,28.89323691,Unknown,oMtozafvZj
+13062,Male,18,0,0,No,Private,Rural,123.79,28.89323691,Unknown,sTlWwzvtZu
+49976,Female,54,0,1,Yes,Private,Urban,140.28,28.89323691,formerly smoked,7soYxEd4Bp
+49341,Female,78,0,0,Yes,Private,Rural,154.75,28.89323691,never smoked,mWRp86ZPrY
+62460,Male,62,0,0,Yes,Private,Rural,115.13,28.89323691,smokes,DPvVg966tk
+40253,Male,27,0,0,No,Private,Rural,191.79,28.89323691,smokes,2YUFVMCPb7
+43913,Female,21,0,0,No,Private,Rural,107.98,28.89323691,never smoked,CCTGScpiCs
+44950,Male,51,1,0,Yes,Private,Rural,163.56,28.89323691,formerly smoked,9Y45ZhJWFs
+937,Male,7,0,0,No,children,Urban,87.94,28.89323691,Unknown,2gEvG7REwA
+61512,Female,71,0,0,Yes,Self-employed,Urban,144.23,28.89323691,formerly smoked,VsVN7l1bki
+1405,Male,1.88,0,0,No,children,Urban,111.65,28.89323691,Unknown,GK5KUj0HEf
+57953,Female,5,0,0,No,children,Urban,129.01,28.89323691,Unknown,z1ljJSxYTt
+7586,Male,24,0,0,No,Self-employed,Rural,111.33,28.89323691,formerly smoked,nGweuf6wkx
+16378,Female,63,0,0,Yes,Govt_job,Urban,123.87,28.89323691,Unknown,XzoFgaVVD5
+5137,Male,64,0,0,Yes,Self-employed,Rural,210,28.89323691,formerly smoked,8ldUg3V6vs
+4559,Male,38,0,0,No,Private,Rural,86.86,28.89323691,Unknown,Mr2zyjPzEc
+48609,Female,81,0,1,Yes,Private,Rural,123.49,28.89323691,smokes,qFDnsVS43j
+72474,Female,82,0,0,Yes,Govt_job,Rural,58.3,28.89323691,never smoked,iw5qGq8wdy
+66818,Male,75,0,0,Yes,Govt_job,Urban,98.91,28.89323691,never smoked,wbG0p13Gux
+8096,Female,49,0,0,Yes,Private,Urban,101.02,28.89323691,smokes,MPDuVNrDu8
+72337,Female,55,0,0,Yes,Private,Urban,231.76,28.89323691,never smoked,qLZI7g3uhC
+52089,Female,23,0,0,No,Private,Urban,126.67,28.89323691,smokes,WKh8Bguwxj
+29095,Male,71,1,0,Yes,Self-employed,Rural,93.6,28.89323691,never smoked,YQVCxHdgNt
+25935,Female,50,0,0,No,Self-employed,Urban,77.67,28.89323691,Unknown,qcOuFYMVuB
+29910,Male,42,0,0,Yes,Private,Urban,83.14,28.89323691,never smoked,gK3YdUeCN6
+54858,Male,66,0,0,Yes,Govt_job,Rural,218.54,28.89323691,smokes,Qn2Kf3l6Zt
+37759,Female,53,0,0,Yes,Private,Rural,72.63,28.89323691,Unknown,RDdSzODjaj
+18141,Male,76,0,1,Yes,Self-employed,Rural,101.43,28.89323691,Unknown,TijdQxgnXb
+354,Female,65,0,0,Yes,Private,Urban,72.49,28.89323691,smokes,wNjS1NaowI
+5777,Female,54,0,0,Yes,Private,Urban,65.49,28.89323691,Unknown,XTnLE45COp
+46210,Female,65,0,0,Yes,Self-employed,Rural,105.29,28.89323691,formerly smoked,3M08nwttMc
+39714,Male,12,0,0,No,children,Urban,64.08,28.89323691,Unknown,9byP2Y7xx9
+6304,Male,48,1,0,Yes,Self-employed,Urban,79.2,28.89323691,never smoked,T1wh9HaJwJ
+18887,Male,52,0,0,Yes,Private,Rural,107.45,28.89323691,formerly smoked,z2tcbvlXKe
+6372,Female,32,0,0,Yes,Private,Urban,97.14,28.89323691,never smoked,Z2sJjycXuR
+40931,Female,41,0,0,Yes,Govt_job,Urban,91.93,28.89323691,smokes,Vh0yu8MZ1U
+15166,Female,75,1,0,Yes,Private,Urban,183,28.89323691,Unknown,Q8oehJ2NSc
+56309,Female,25,0,0,Yes,Private,Rural,69.24,28.89323691,never smoked,fJs7WEzNys
+10603,Female,68,0,0,Yes,Private,Rural,81.38,28.89323691,Unknown,rzZQ7PoBNV
+38043,Female,1.24,0,0,No,children,Rural,122.04,28.89323691,Unknown,oqRhpqHGsA
+65801,Female,20,0,0,No,Private,Urban,73.83,28.89323691,Unknown,vOA5BHDcxa
+59953,Female,15,0,0,No,Private,Rural,69.38,28.89323691,never smoked,6MOWzkIPqF
+35829,Female,33,0,0,Yes,Private,Urban,242.84,28.89323691,smokes,SUP9mntfyo
+3154,Female,81,0,0,Yes,Self-employed,Rural,114.88,28.89323691,formerly smoked,xEJwazK5Sa
+45754,Female,20,0,0,No,Private,Urban,75.94,28.89323691,never smoked,mq3cYpxrqG
+64541,Male,23,0,0,Yes,Private,Urban,115.83,28.89323691,never smoked,wYdjJpgf5d
+48614,Male,59,0,0,Yes,Govt_job,Urban,99.69,28.89323691,smokes,woISp7VLbN
+15969,Female,41,0,0,Yes,Self-employed,Rural,102.89,28.89323691,formerly smoked,sxZAY5INJN
+50889,Female,21,0,0,No,Govt_job,Rural,56.63,28.89323691,never smoked,mVk2g07mlz
+4538,Female,29,0,0,No,Private,Urban,81.43,28.89323691,formerly smoked,tZYHGGFyKI
+40393,Female,32,0,0,No,Private,Urban,68.19,28.89323691,never smoked,kaGmvnBpxH
+53610,Male,53,0,0,Yes,Private,Urban,80.81,28.89323691,formerly smoked,FwYg47L42f
+48210,Male,59,0,0,Yes,Private,Rural,64.51,28.89323691,never smoked,C6tDy6NhT3
+63491,Female,63,0,0,Yes,Private,Urban,109.65,28.89323691,formerly smoked,GRRTpAB9Bz
+51883,Female,52,0,0,Yes,Govt_job,Rural,69.11,28.89323691,never smoked,o0Sak7HPL6
+44010,Female,3,0,0,No,children,Urban,57.33,28.89323691,Unknown,XFG35QLvSA
+1842,Male,58,0,0,Yes,Private,Urban,94,28.89323691,Unknown,MICuKCk3K0
+34720,Male,45,0,1,Yes,Private,Rural,93.77,28.89323691,Unknown,bmrEvwAOOa
+14711,Male,63,0,0,Yes,Self-employed,Urban,82.08,28.89323691,formerly smoked,odw39QObKi
+20468,Female,32,0,0,Yes,Private,Urban,80.8,28.89323691,never smoked,AJlbLUzpmr
+897,Male,3,0,0,No,children,Rural,65.85,28.89323691,Unknown,fSuRVsttOn
+29104,Female,19,0,0,No,Private,Urban,110.7,28.89323691,never smoked,4XdFquuoJU
+38036,Female,23,0,0,No,Private,Urban,124.5,28.89323691,Unknown,SpXIiwSedg
+36666,Male,14,0,0,No,children,Urban,57.95,28.89323691,Unknown,4ZAJOJnVOp
+16316,Male,35,0,0,Yes,Private,Rural,92.82,28.89323691,Unknown,VLZhtMDNyf
+61365,Male,45,0,0,Yes,Private,Rural,58.25,28.89323691,smokes,lSJraoHUeV
+26893,Male,8,0,0,No,children,Urban,101.26,28.89323691,Unknown,UgsA0p2UiA
+2513,Male,59,0,1,Yes,Govt_job,Urban,188.69,28.89323691,formerly smoked,p2jSJ7G1cu
+17835,Female,43,0,0,No,Self-employed,Rural,92.4,28.89323691,Unknown,GxXf0r99XS
+45713,Female,57,0,0,Yes,Govt_job,Urban,219.5,28.89323691,formerly smoked,zDZEx2FuXG
+37660,Male,11,0,0,No,children,Rural,105.73,28.89323691,never smoked,ddzWJfhJEB
+24782,Male,36,0,0,Yes,Private,Rural,83.79,28.89323691,smokes,QWq2Rp477C
+63416,Female,16,0,0,No,Private,Urban,58.02,28.89323691,Unknown,pWuhkRqby1
+16953,Female,60,0,0,Yes,Govt_job,Rural,61.94,28.89323691,formerly smoked,FiOSGjbxcC
+24272,Male,63,0,0,Yes,Govt_job,Rural,217.66,28.89323691,formerly smoked,uEoWfWITvp
+54347,Male,61,0,0,Yes,Self-employed,Rural,155.32,28.89323691,formerly smoked,3J4w12cO3S
+33768,Female,16,0,0,No,Self-employed,Urban,88.85,28.89323691,Unknown,j64zAaCH50
+62793,Male,37,0,0,Yes,Private,Urban,79.56,28.89323691,never smoked,ePrAehKJLK
+33462,Male,39,0,0,Yes,Private,Urban,92.32,28.89323691,never smoked,4kXXq5Izsx
+43510,Female,50,1,0,Yes,Govt_job,Urban,59.89,28.89323691,never smoked,OmLhds94eD
+29179,Female,76,1,1,Yes,Private,Rural,102.08,28.89323691,smokes,o4aD1GhSGf
+5511,Male,66,0,0,Yes,Self-employed,Urban,71.38,28.89323691,formerly smoked,KjcOEE8vYc
+67144,Female,65,0,0,Yes,Self-employed,Urban,82.21,28.89323691,Unknown,OA4NTpTdx7
+15515,Female,48,0,0,Yes,Self-employed,Rural,209.9,28.89323691,smokes,v4PkYbREiX
+48759,Female,45,0,0,Yes,Private,Rural,176.48,28.89323691,formerly smoked,xyavOZ5SzV
+38578,Female,35,0,0,No,Private,Urban,71.81,28.89323691,Unknown,qBO3vcC2ZW
+70241,Female,22,0,0,No,Private,Urban,66.29,28.89323691,smokes,oGMCnHH7sy
+66647,Male,31,0,0,Yes,Private,Rural,100.52,28.89323691,Unknown,1IYs1NzzIH
+39450,Male,22,0,0,No,Private,Rural,58.96,28.89323691,Unknown,q7mctiJTXc
+3591,Female,63,1,0,Yes,Private,Rural,96.77,28.89323691,never smoked,l5syQDpNUr
+25138,Female,78,1,0,Yes,Private,Rural,91.63,28.89323691,smokes,7yMHWR0yQ9
+17277,Male,4,0,0,No,children,Urban,97.51,28.89323691,Unknown,C8EZ2s8pXc
+35333,Male,76,1,0,Yes,Private,Rural,225.6,28.89323691,never smoked,u5jSBTsntd
+29221,Female,39,0,0,Yes,Private,Urban,92.82,28.89323691,never smoked,WPnlhIvo5b
+38858,Male,2,0,0,No,children,Rural,65.67,28.89323691,Unknown,3gLtWbSmph
+17926,Female,48,0,0,Yes,Govt_job,Rural,111.64,28.89323691,Unknown,1hza6pCkU0
+46035,Male,1,0,0,No,children,Urban,84.85,28.89323691,Unknown,rGDUUYD6cv
+24876,Male,35,0,0,Yes,Private,Urban,82.81,28.89323691,never smoked,mGSTV9xDSk
+22536,Female,12,0,0,No,children,Urban,85.04,28.89323691,never smoked,Bs3YYFUUpd
+68708,Female,23,0,0,No,Private,Urban,64.1,28.89323691,Unknown,2EM3tnOxcR
+19467,Male,60,1,0,Yes,Private,Urban,86.04,28.89323691,smokes,QPloCkbVQ1
+16091,Male,14,0,0,No,Private,Rural,103.44,28.89323691,never smoked,TRkugBv5T5
+17515,Female,9,0,0,No,children,Rural,81.18,28.89323691,Unknown,az5efz7dv2
+26830,Female,47,0,0,Yes,Self-employed,Rural,68.37,28.89323691,smokes,vEQ7YEO1oU
+25883,Female,82,1,0,Yes,Self-employed,Urban,77.32,28.89323691,Unknown,WgvsxSkNlm
+43657,Male,64,0,0,Yes,Govt_job,Rural,187.87,28.89323691,never smoked,ipuJTOHb41
+24603,Male,77,0,0,Yes,Private,Urban,222.85,28.89323691,formerly smoked,5dTUzJK4OT
+70654,Female,25,0,0,No,Private,Rural,100.82,28.89323691,Unknown,fFLZ1vCHYE
+72108,Male,8,0,0,No,children,Rural,56.3,28.89323691,Unknown,YGaCR4lHH9
+35117,Female,78,0,0,Yes,Self-employed,Rural,84.49,28.89323691,never smoked,VGPB1WjAOs
+70857,Female,55,0,0,Yes,Govt_job,Urban,198.36,28.89323691,smokes,SNR5B0uyni
+2209,Female,47,0,0,Yes,Govt_job,Urban,100.31,28.89323691,smokes,u9k3F3BM0H
+70122,Female,29,0,0,Yes,Private,Rural,72.52,28.89323691,never smoked,V1hcBk81fB
+66110,Female,55,0,0,Yes,Private,Rural,63.47,28.89323691,Unknown,O7GDUaj5Fb
+21608,Male,56,1,0,Yes,Govt_job,Urban,72.79,28.89323691,smokes,psxJi8Ex36
+48069,Female,61,0,0,Yes,Private,Rural,194.53,28.89323691,never smoked,g6gW8jJBfA
+24066,Female,45,0,0,Yes,Private,Urban,72.65,28.89323691,Unknown,MIU1g3sa0F
+67063,Male,62,0,0,Yes,Self-employed,Urban,130.56,28.89323691,Unknown,AWtQdg8lig
+38488,Female,30,0,0,Yes,Private,Urban,67.78,28.89323691,smokes,sGzN7qstBA
+72435,Female,37,0,0,Yes,Private,Urban,217.11,28.89323691,never smoked,IuIeZam6kZ
+47751,Female,19,0,0,No,Private,Urban,131.23,28.89323691,Unknown,cQLg23Xjnd
+52220,Female,26,0,0,No,Private,Rural,154.08,28.89323691,formerly smoked,uGjmpBiDXg
+20129,Male,51,0,0,Yes,Private,Rural,78.29,28.89323691,never smoked,YX0CQTDP2d
+10333,Female,45,0,0,Yes,Private,Urban,90.35,28.89323691,never smoked,7eMs9u7ti3
+33144,Female,68,0,0,No,Govt_job,Urban,121.66,28.89323691,smokes,6xPIkbeT9U
+72497,Female,5,0,0,No,children,Rural,111.92,28.89323691,Unknown,g6Vt9VN4s0
+2421,Female,58,0,0,Yes,Private,Urban,90.26,28.89323691,never smoked,IdtvMUfR1n
+16600,Male,9,0,0,No,children,Rural,65.52,28.89323691,Unknown,5XjQJZj2Op
+41911,Female,21,0,0,Yes,Private,Rural,149.9,28.89323691,Unknown,mYMdVdChS6
+32840,Female,52,0,0,Yes,Private,Urban,97.32,28.89323691,smokes,wObDzgc4Nj
+49797,Female,28,0,0,No,Private,Rural,75.53,28.89323691,never smoked,5Eu64P9fsg
+737,Male,10,0,0,No,children,Urban,88.69,28.89323691,Unknown,EoOsGYzk1a
+6844,Male,33,0,0,Yes,Private,Urban,98.74,28.89323691,never smoked,hrnIZNvw4N
+44938,Female,1.4,0,0,No,children,Urban,129.07,28.89323691,Unknown,wm68vMF03b
+30285,Male,72,0,1,Yes,Self-employed,Rural,74.36,28.89323691,never smoked,UdD8WDroF4
+25777,Male,75,0,0,Yes,Private,Rural,87.69,28.89323691,formerly smoked,A0wDtpWNfP
+2070,Male,52,0,0,Yes,Private,Urban,95.85,28.89323691,smokes,tQe2ajfKDB
+63455,Male,26,0,0,Yes,Private,Urban,70.61,28.89323691,never smoked,kYMRRurBbH
+21724,Female,42,0,0,Yes,Self-employed,Urban,124.34,28.89323691,formerly smoked,yavJ7jCmew
+69249,Female,3,0,0,No,children,Urban,124.5,28.89323691,Unknown,0ZSE9zumzY
+21521,Male,64,0,1,Yes,Private,Urban,103.28,28.89323691,smokes,1fNmGVgGaW
+42500,Male,0.24,0,0,No,children,Rural,146.97,28.89323691,Unknown,r1FxQmeVEM
+6493,Male,31,0,0,No,Private,Urban,97.78,28.89323691,smokes,fcHZ1BYq4D
+45399,Male,60,0,0,Yes,Private,Urban,80.74,28.89323691,Unknown,lvi0sRuIpW
+19585,Female,21,0,0,No,Private,Rural,93,28.89323691,never smoked,Mr4xjAtMyt
+62817,Male,60,0,0,Yes,Private,Urban,129.16,28.89323691,smokes,MSovitjVG8
+25919,Male,48,1,0,Yes,Self-employed,Urban,83.34,28.89323691,never smoked,kgLi2kaZK4
+38316,Male,55,0,0,Yes,Private,Rural,118.69,28.89323691,Unknown,GXztxIXL6a
+60963,Female,54,0,0,Yes,Private,Rural,151.33,28.89323691,formerly smoked,7frFn6mO02
+23240,Female,41,0,0,Yes,Private,Rural,91.46,28.89323691,never smoked,vxCGNh1XYi
+59642,Female,45,0,0,Yes,Private,Urban,107.29,28.89323691,never smoked,zRmG46sXhr
+64006,Female,15,0,0,No,Private,Urban,121.6,28.89323691,never smoked,Nvh5AN0PC9
+65712,Male,19,0,0,No,Private,Urban,73.33,28.89323691,never smoked,eztYfElKZ8
+16113,Female,47,0,0,Yes,Govt_job,Rural,100.41,28.89323691,never smoked,bAognoocWU
+65109,Male,47,0,0,Yes,Private,Urban,71.42,28.89323691,smokes,bbMCIU2EMx
+65252,Female,63,0,0,Yes,Govt_job,Rural,55.57,28.89323691,formerly smoked,AWHqC14LjE
+53399,Male,74,0,0,Yes,Private,Rural,65.28,28.89323691,never smoked,Iw0S3N01Pn
+36946,Male,74,0,0,Yes,Private,Rural,92.67,28.89323691,formerly smoked,tyaayQRTzf
+46261,Male,55,0,0,Yes,Private,Urban,76.51,28.89323691,Unknown,AesgP72JAE
+42624,Female,52,0,0,Yes,Private,Urban,93.14,28.89323691,never smoked,8SfNxGUTdT
+11573,Female,19,0,0,No,Private,Rural,72.39,28.89323691,smokes,ZoD9KXcpDN
+23009,Male,46,0,0,Yes,Private,Urban,91.08,28.89323691,never smoked,UkYsWSZXNm
+24885,Male,79,0,1,Yes,Self-employed,Urban,88.83,28.89323691,smokes,dsd3otcdXL
+46363,Male,37,0,0,Yes,Private,Rural,66.17,28.89323691,never smoked,Gq5uTir6ls
+70783,Female,43,0,0,Yes,Private,Urban,96.3,28.89323691,smokes,0o1W3Lc8Qq
+2868,Female,54,0,0,Yes,Govt_job,Rural,102.61,28.89323691,Unknown,CmB7IWPTSo
+56324,Female,53,0,0,Yes,Self-employed,Rural,81.76,28.89323691,formerly smoked,HNGzejPhmh
+47521,Female,55,1,0,Yes,Govt_job,Urban,186.4,28.89323691,never smoked,IgSr1nKh8r
+63938,Female,49,0,0,Yes,Self-employed,Urban,149.13,28.89323691,smokes,U8VbBwrAAZ
+56791,Male,9,0,0,No,children,Urban,170.76,28.89323691,Unknown,eNFlT1i28r
+37320,Female,77,0,0,Yes,Private,Rural,80.85,28.89323691,Unknown,UDiTW0jToS
+42212,Female,38,0,0,Yes,Private,Urban,158.48,28.89323691,formerly smoked,eWuwu8mP0y
+17950,Male,56,0,0,Yes,Private,Urban,96.93,28.89323691,smokes,QTuPSprc7D
+20565,Male,13,0,0,No,children,Rural,85.87,28.89323691,Unknown,IPjg1O61X1
+42830,Male,80,0,1,Yes,Private,Urban,120.09,28.89323691,never smoked,DGYC2ZgHyz
+48851,Female,9,0,0,No,children,Rural,77.67,28.89323691,Unknown,qpqryRzqwC
+72414,Male,16,0,0,No,Private,Urban,134.8,28.89323691,never smoked,x25QdVhGwz
+69623,Male,46,0,0,Yes,Private,Urban,85.84,28.89323691,never smoked,k9bkYE1hep
+40378,Male,45,1,0,Yes,Self-employed,Urban,90.43,28.89323691,smokes,KjgPcl2pc5
+55466,Female,69,0,1,Yes,Private,Urban,196.33,28.89323691,never smoked,W1QSt3eobO
+65419,Male,73,0,1,Yes,Govt_job,Rural,70.23,28.89323691,never smoked,GLNbO4JQTq
+63362,Female,37,0,0,Yes,Private,Urban,60.61,28.89323691,formerly smoked,rHHLyCUKO6
+27017,Male,28,0,0,No,Private,Urban,75.92,28.89323691,never smoked,SioehZ0xIb
+14099,Female,57,0,0,Yes,Govt_job,Urban,97.39,28.89323691,Unknown,YtsjWf2kdY
+37128,Male,34,0,0,Yes,Private,Rural,134.61,28.89323691,never smoked,TRac75yJaj
+72701,Male,2,0,0,No,children,Rural,112.66,28.89323691,Unknown,x3DYGj1CeA
+59130,Female,27,0,0,No,Private,Rural,226.75,28.89323691,Unknown,jktmr8QOGr
+67956,Female,73,0,0,Yes,Private,Urban,90.01,28.89323691,formerly smoked,YO4qBxea0N
+35602,Female,52,0,0,Yes,Govt_job,Rural,107.84,28.89323691,formerly smoked,VKewQnrJSt
+34661,Male,48,1,0,Yes,Private,Urban,185,28.89323691,never smoked,HMpXcJCoW2
+64494,Female,34,0,0,Yes,Private,Urban,133.82,28.89323691,never smoked,GEkEQPcUq6
+13380,Male,14,0,0,No,children,Urban,111.27,28.89323691,Unknown,WC4bkJgt5o
+58645,Female,76,0,0,Yes,Private,Rural,96.24,28.89323691,never smoked,3iU4eiIreZ
+15255,Female,16,0,0,No,Private,Rural,94.03,28.89323691,never smoked,YWsCGzXCnm
+10584,Male,8,0,0,No,children,Urban,88.02,28.89323691,Unknown,8EMk4AzXFK
+47600,Female,47,0,0,Yes,Private,Urban,96.04,28.89323691,Unknown,T8Gr6i5ZgM
+53957,Male,71,0,0,Yes,Self-employed,Urban,96.04,28.89323691,formerly smoked,aopL8x3RU6
+43244,Female,40,0,0,Yes,Private,Rural,131.99,28.89323691,never smoked,jI7H5tY1aO
+38474,Male,22,0,0,Yes,Govt_job,Urban,131.3,28.89323691,never smoked,8SAl85EVBH
+61895,Female,65,0,0,Yes,Private,Rural,220.47,28.89323691,never smoked,YXsvy1fwXz
+48875,Male,12,0,0,No,children,Rural,196.91,28.89323691,Unknown,frCMYVB59U
+45033,Male,59,0,0,Yes,Govt_job,Urban,216,28.89323691,smokes,qxH4gQ34vB
+34188,Female,47,0,0,Yes,Govt_job,Urban,95.07,28.89323691,formerly smoked,c1b0w7X5yh
+12849,Female,28,0,0,Yes,Private,Urban,87.92,28.89323691,Unknown,p2nez3qv05
+29694,Female,68,0,0,Yes,Private,Rural,95.36,28.89323691,smokes,lewT1wzRER
+30806,Male,37,0,0,Yes,Self-employed,Urban,87.16,28.89323691,formerly smoked,GMSJBMytpW
+58253,Male,5,0,0,No,children,Urban,71.92,28.89323691,Unknown,m81lxVZu8m
+57679,Male,1.08,0,0,No,children,Urban,167.66,28.89323691,Unknown,NPA9yILnCM
+57549,Female,76,0,0,Yes,Self-employed,Urban,110.07,28.89323691,never smoked,rYiqehxSqc
+35229,Male,57,0,0,Yes,Govt_job,Urban,71.71,28.89323691,smokes,oTnXGOtPjB
+23176,Female,51,1,0,Yes,Private,Urban,173.96,28.89323691,formerly smoked,kOl3BtcE8I
+55982,Female,63,0,0,Yes,Self-employed,Urban,65.71,28.89323691,smokes,DIwjIbR3uq
+29258,Female,37,0,0,No,Private,Urban,89.11,28.89323691,never smoked,wN9Rd980nm
+10649,Female,82,0,0,Yes,Private,Urban,80,28.89323691,never smoked,eunrIRRwQU
+28258,Female,80,0,0,Yes,Self-employed,Urban,75.06,28.89323691,Unknown,wFDY3yYbeg
+22269,Female,69,1,0,Yes,Govt_job,Urban,112.2,28.89323691,never smoked,zmCmYjWnQ1
+58599,Female,67,0,0,Yes,Private,Rural,62.66,28.89323691,formerly smoked,vKhLxjTjac
+35178,Male,7,0,0,No,children,Urban,98.12,28.89323691,Unknown,JoCDhDPA5h
+15579,Male,72,0,0,Yes,Self-employed,Rural,99.73,28.89323691,formerly smoked,6WWkLC0Cxa
+46068,Male,58,0,0,No,Self-employed,Rural,170.93,28.89323691,Unknown,Le8H4CPL5M
+12469,Female,30,0,0,Yes,Private,Urban,74.43,28.89323691,never smoked,KlaC6vPJiT
+58820,Male,56,0,0,Yes,Private,Rural,86.36,28.89323691,formerly smoked,1vuzTdyRjj
+45259,Male,47,0,0,Yes,Private,Rural,110.38,28.89323691,Unknown,GIB33NwIow
+63779,Female,16,0,0,No,Private,Rural,79.03,28.89323691,Unknown,ATWj1dFKS9
+71250,Female,29,0,0,Yes,Private,Rural,62.48,28.89323691,never smoked,ICVRqF1S6z
+3115,Female,3,0,0,No,children,Urban,116.6,28.89323691,Unknown,TRrnNEYsvU
+54172,Female,41,0,0,Yes,Private,Urban,140.93,28.89323691,Unknown,x0YH5mYcri
+36317,Female,41,0,0,Yes,Private,Rural,134.29,28.89323691,smokes,95u5jvVpaG
+3724,Female,51,0,0,Yes,Govt_job,Urban,86.25,28.89323691,never smoked,J52J0FTDLy
+16980,Female,61,0,0,No,Private,Rural,69.91,28.89323691,never smoked,ORXkJPMoxF
+44510,Female,56,0,0,Yes,Private,Rural,131.63,28.89323691,never smoked,kBJAGAnY5h
+67620,Male,30,0,0,Yes,Govt_job,Rural,66.01,28.89323691,smokes,MNAVYk1SSn
+30432,Male,65,1,0,Yes,Self-employed,Urban,113.86,28.89323691,never smoked,2ybV5cx989
+67758,Male,9,0,0,No,children,Urban,114.99,28.89323691,Unknown,VdKoEE8JRa
+6480,Male,62,0,0,No,Govt_job,Urban,93.55,28.89323691,never smoked,uqxGKqOZBa
+63912,Female,77,0,0,Yes,Govt_job,Rural,167.59,28.89323691,formerly smoked,uistkTtdEQ
+22259,Male,10,0,0,No,children,Rural,77.51,28.89323691,Unknown,P9RYY5mSmi
+61010,Female,60,0,0,Yes,Private,Urban,114.34,28.89323691,smokes,tIjc6t6Q7E
+49574,Female,56,0,0,Yes,Private,Rural,227.04,28.89323691,smokes,rGou5vVfTK
+51254,Female,65,0,0,No,Private,Urban,74.5,28.89323691,never smoked,0EXoNEnSp4
+35378,Female,60,1,0,No,Private,Urban,96,28.89323691,smokes,ygkNS7tot7
+13728,Male,8,0,0,No,children,Rural,90.26,28.89323691,Unknown,bROjIBHi7e
+30186,Female,5,0,0,No,children,Urban,81.66,28.89323691,Unknown,P873x6cJNr
+34896,Female,17,0,0,No,Private,Rural,92.11,28.89323691,never smoked,sUfXUaPIsE
+48406,Male,0.88,0,0,No,children,Urban,85.38,28.89323691,Unknown,C8LUNghZIp
+46653,Female,81,1,1,Yes,Private,Rural,59.28,28.89323691,never smoked,35UqC6OMN7
+1099,Female,15,0,0,No,children,Rural,101.15,28.89323691,Unknown,vjBTMDvmsT
+30491,Female,39,0,0,Yes,Private,Urban,78.9,28.89323691,never smoked,AMCAvmDaTi
+54807,Male,62,1,1,Yes,Private,Rural,176.25,28.89323691,never smoked,z17xBcLv43
+70845,Male,73,0,1,Yes,Private,Rural,62.44,28.89323691,smokes,Yijq6Aflrc
+44494,Female,38,0,0,Yes,Private,Rural,84.31,28.89323691,smokes,u4dA8IHVnS
+62454,Female,12,0,0,No,children,Urban,63.98,28.89323691,formerly smoked,4XFDfoJ0bd
+45627,Male,60,0,0,Yes,Private,Rural,70.52,28.89323691,formerly smoked,VQB3ajoIZ5
+4174,Female,45,1,0,Yes,Private,Urban,93.21,28.89323691,never smoked,YamkIEL9sh
+14372,Male,50,0,0,Yes,Self-employed,Urban,192.16,28.89323691,never smoked,mY3liSxGFO
+10416,Male,71,0,1,Yes,Private,Urban,215.72,28.89323691,smokes,xUju590KK2
+55526,Male,46,0,0,Yes,Govt_job,Urban,58.63,28.89323691,never smoked,f5csZzL4QE
+52826,Male,60,0,0,Yes,Private,Rural,62.6,28.89323691,Unknown,Lwsl6x2Dnr
+56746,Male,46,1,0,Yes,Private,Urban,65.5,28.89323691,never smoked,NWNh7G8LO3
+54072,Female,11,0,0,No,children,Urban,81.31,28.89323691,never smoked,CK0LM9H4ei
+49760,Female,63,0,0,Yes,Private,Rural,78.96,28.89323691,never smoked,lVx29nfHNw
+65564,Female,48,0,0,Yes,Private,Urban,57.43,28.89323691,formerly smoked,miiEeEAKVV
+58936,Male,59,0,0,Yes,Private,Rural,203.16,28.89323691,Unknown,6eqgmxjFVv
+68138,Male,49,0,0,Yes,Private,Urban,92.02,28.89323691,never smoked,AKVKkdyO4O
+50363,Female,73,1,0,Yes,Private,Rural,60.98,28.89323691,formerly smoked,tNAqG15iAt
+39683,Male,26,0,0,No,Private,Rural,71.26,28.89323691,Unknown,n0WQCrf1nI
+18595,Female,77,0,0,Yes,Private,Urban,99.78,28.89323691,never smoked,hUFIgYGTz3
+64912,Female,59,0,0,Yes,Self-employed,Rural,201.45,28.89323691,smokes,SDXZFff0fE
+2573,Male,56,0,0,Yes,Govt_job,Rural,84.58,28.89323691,Unknown,fvKDHkGNq5
+60683,Male,53,0,1,Yes,Govt_job,Urban,77.3,28.89323691,never smoked,oRhpn1hszw
+57086,Female,52,0,0,Yes,Private,Urban,126.68,28.89323691,never smoked,V1K0UMHjax
+16652,Female,69,0,0,Yes,Self-employed,Urban,99.68,28.89323691,formerly smoked,7UpROGD4oK
+18752,Male,60,0,0,Yes,Private,Rural,87.86,28.89323691,formerly smoked,yNMvp6Vq89
+35152,Male,10,0,0,No,children,Urban,76.92,28.89323691,Unknown,2gcgzfzH8M
+72340,Male,21,0,0,No,Private,Urban,120.94,28.89323691,formerly smoked,8IwwfKe4Sz
+67724,Female,65,0,0,Yes,Private,Rural,70.06,28.89323691,Unknown,Gsl1AuhHqX
+2849,Male,32,0,0,Yes,Private,Urban,93.52,28.89323691,Unknown,4ai8yeOAxC
+61836,Female,0.8,0,0,No,children,Urban,106.59,28.89323691,Unknown,Ti2i7nBkqD
+8778,Female,79,0,0,Yes,Self-employed,Rural,97.81,28.89323691,formerly smoked,RUVOj1kmka
+2005,Male,78,0,1,Yes,Self-employed,Urban,169.43,28.89323691,formerly smoked,u9hM8uaz7O
+51524,Female,34,0,0,Yes,Private,Rural,94.44,28.89323691,Unknown,CtpLt8Prpk
+30790,Female,75,1,0,Yes,Govt_job,Urban,88.83,28.89323691,never smoked,h0Mu5cUyfF
+63337,Female,42,0,0,Yes,Private,Rural,69.99,28.89323691,smokes,cbLWAsbJP4
+66264,Male,29,0,0,Yes,Govt_job,Urban,102.4,28.89323691,smokes,gZUE5gKO3v
+56857,Male,46,1,0,Yes,Govt_job,Urban,85.62,28.89323691,formerly smoked,2kjs4VHJ9Q
+59762,Male,61,0,0,Yes,Private,Urban,227.98,28.89323691,Unknown,N32bcbz6a5
+61339,Male,47,0,0,Yes,Self-employed,Urban,95.04,28.89323691,never smoked,yq3rg0euOz
+39042,Male,2,0,0,No,children,Urban,70.93,28.89323691,Unknown,myIoX6kImC
+16481,Female,23,0,0,No,Govt_job,Rural,71.81,28.89323691,Unknown,AaLwtQlqOV
+15018,Female,23,0,0,No,Govt_job,Urban,84.46,28.89323691,formerly smoked,iM8N3wf4Pv
+49702,Female,81,0,0,Yes,Self-employed,Rural,101.32,28.89323691,formerly smoked,sSVZGZOYKm
+57904,Male,15,0,0,No,Private,Urban,190.13,28.89323691,never smoked,1HpZzIZVj0
+5646,Female,2,0,0,No,children,Rural,92.3,28.89323691,Unknown,9zmR4RP4Nn
+4679,Female,38,0,0,Yes,Private,Rural,100.05,28.89323691,smokes,32CdFTnLbb
+35123,Female,1.24,0,0,No,children,Urban,84.2,28.89323691,Unknown,dLgRjuaIIA
+20165,Female,77,0,0,Yes,Private,Urban,250.8,28.89323691,never smoked,e0uNIAxjdl
+41730,Female,46,0,0,No,Govt_job,Rural,112.29,28.89323691,Unknown,IKFhWk592u
+38761,Female,50,0,0,Yes,Private,Urban,65.98,28.89323691,never smoked,OOOlmFIbGO
+19590,Male,48,0,0,Yes,Govt_job,Urban,78.24,28.89323691,never smoked,etBXWn8OOl
+46498,Female,57,0,0,Yes,Private,Urban,217.4,28.89323691,never smoked,GTgukTPD4n
+35069,Female,50,1,1,No,Govt_job,Urban,79.79,28.89323691,smokes,Kpie0ZMt2A
+61103,Female,64,1,0,Yes,Self-employed,Urban,190.92,28.89323691,never smoked,9LrAAkKYyL
+25095,Male,44,0,0,Yes,Govt_job,Urban,94.76,28.89323691,formerly smoked,SgHzNmFk5r
+60003,Male,81,0,0,Yes,Govt_job,Rural,89.02,28.89323691,never smoked,ipPr1rhY6n
+49229,Male,52,0,0,No,Govt_job,Rural,72.71,28.89323691,formerly smoked,msHEiPkGOT
+40390,Female,12,0,0,No,children,Rural,150.03,28.89323691,never smoked,VT7Y3ohAND
+42393,Male,14,0,0,No,children,Rural,142.38,28.89323691,never smoked,CVmJrbDyNF
+7828,Male,59,1,0,Yes,Self-employed,Urban,182.9,28.89323691,smokes,jGmk2IGPSO
+42305,Female,41,0,0,No,Private,Rural,100.75,28.89323691,never smoked,xSa7bXMc6X
+35315,Male,65,0,0,Yes,Self-employed,Urban,95.88,28.89323691,never smoked,g3ZsQKp2ck
+63144,Male,17,0,0,No,Govt_job,Urban,123.04,28.89323691,never smoked,4Hi0jXEftS
+58153,Female,18,0,0,No,Private,Urban,123.66,28.89323691,never smoked,4i2L2hSFfv
+27717,Female,56,0,0,Yes,Self-employed,Urban,112.16,28.89323691,Unknown,oF1INZuI4M
+40264,Female,17,0,0,No,Private,Rural,99.29,28.89323691,Unknown,fj3N1GdGVC
+59743,Male,64,0,1,Yes,Self-employed,Rural,69.28,28.89323691,formerly smoked,ezT59Dz2tM
+15533,Male,46,0,0,No,Private,Urban,107.59,28.89323691,formerly smoked,eOiNjzevBc
+50903,Female,29,0,0,Yes,Private,Urban,116.98,28.89323691,never smoked,qmvBnajoqK
+35276,Female,6,0,0,No,children,Rural,84.1,28.89323691,Unknown,BpFjtQfbIw
+23587,Female,16,0,0,No,Never_worked,Urban,84.4,28.89323691,never smoked,0VPkgsEP2c
+66794,Female,44,0,0,Yes,Govt_job,Rural,81.13,28.89323691,never smoked,QzwXrDkWW5
+2013,Male,14,0,0,No,Private,Rural,110.72,28.89323691,never smoked,zYtn2HsnFG
+49537,Male,14,0,0,No,Private,Rural,108.65,28.89323691,never smoked,zfMYyxaCNp
+315,Male,45,0,0,Yes,Private,Rural,65.42,28.89323691,never smoked,NzgseBDdc6
+53862,Female,41,0,0,Yes,Govt_job,Rural,106.35,28.89323691,never smoked,MdiEM0jYcl
+40951,Female,1.24,0,0,No,children,Rural,77.33,28.89323691,Unknown,qPWN0o2GO4
+37299,Male,57,0,0,Yes,Private,Urban,107.49,28.89323691,never smoked,QDsJMoaHef
+10973,Male,43,0,0,Yes,Private,Urban,91.13,28.89323691,never smoked,6SPbDuP8G1
+3816,Male,62,0,0,Yes,Private,Rural,80.72,28.89323691,formerly smoked,X267GNWeyg
+69665,Female,63,0,0,Yes,Private,Rural,60.22,28.89323691,never smoked,Sg08XbksWj
+28183,Female,13,0,0,No,children,Urban,75.78,28.89323691,Unknown,hDeSpormhT
+15601,Female,50,0,0,Yes,Private,Urban,93.51,28.89323691,smokes,0MVygk9SQn
+67880,Male,5,0,0,No,children,Urban,148.52,28.89323691,Unknown,jlTavuOov7
+9730,Male,27,0,0,Yes,Private,Urban,76.19,28.89323691,never smoked,gxWCvGWO3S
+65895,Female,52,0,0,Yes,Private,Urban,98.27,28.89323691,Unknown,0RVh7QhI3H
+66464,Male,63,0,0,Yes,Private,Urban,222.66,28.89323691,formerly smoked,yZzAK58hE2
+19699,Female,50,0,0,No,Private,Urban,85.77,28.89323691,never smoked,7Fz42ROK7n
+205,Female,43,0,0,Yes,Private,Rural,88.23,28.89323691,Unknown,sx9485r256
+9107,Female,8,0,0,No,children,Rural,92.65,28.89323691,Unknown,s2wv0toODn
+59335,Male,38,0,0,Yes,Govt_job,Rural,69.88,28.89323691,smokes,OlpIuPJNNM
+59454,Female,79,0,0,Yes,Self-employed,Urban,74.35,28.89323691,formerly smoked,pIP8a8UX4O
+53489,Male,11,0,0,No,children,Rural,73.28,28.89323691,never smoked,0IKGPfFcuW
+38354,Female,62,0,0,Yes,Self-employed,Urban,91.82,28.89323691,Unknown,mV8kaCWyVR
+43837,Male,33,0,0,Yes,Private,Urban,105.19,28.89323691,smokes,Az9XkX3amJ
+5477,Male,63,0,1,Yes,Self-employed,Urban,82.72,28.89323691,never smoked,xQ8csirwOH
+64974,Male,0.24,0,0,No,children,Urban,58.35,28.89323691,Unknown,099aKpJL8T
+34068,Female,23,0,0,Yes,Govt_job,Urban,77.53,28.89323691,formerly smoked,flIcKscDSJ
+60145,Female,38,0,0,Yes,Private,Urban,77.35,28.89323691,never smoked,Xf86qCG21T
+56804,Female,34,0,0,No,Govt_job,Urban,60.36,28.89323691,never smoked,xGWET6jhbA
+13049,Female,50,0,0,Yes,Private,Rural,114.05,28.89323691,never smoked,K56401KyTZ
+9079,Female,76,0,1,Yes,Self-employed,Urban,202.21,28.89323691,formerly smoked,edHy1iiBiw
+52367,Male,46,0,0,Yes,Private,Urban,58.42,28.89323691,formerly smoked,bIwKP37KN1
+32522,Male,19,0,0,No,Private,Urban,103.92,28.89323691,Unknown,TkS7c3kCO4
+5350,Female,36,0,0,Yes,Private,Rural,103.76,28.89323691,never smoked,EuCpoGBGSc
+3428,Female,61,0,0,Yes,Self-employed,Urban,77.06,28.89323691,never smoked,yHh2U5DjIy
+51085,Female,25,0,0,No,Private,Urban,181.3,28.89323691,never smoked,ydGyTnFoYy
+60586,Female,68,0,0,Yes,Private,Rural,85.29,28.89323691,formerly smoked,byjKAs74vv
+59988,Female,26,1,0,Yes,Private,Urban,107.59,28.89323691,smokes,V7FeJRNHPq
+34122,Female,17,0,0,No,Private,Urban,87.72,28.89323691,smokes,8eP5R51ibt
+66370,Female,5,0,0,No,children,Rural,59.78,28.89323691,Unknown,Zq3req206a
+10396,Male,79,1,0,No,Private,Urban,96.52,28.89323691,Unknown,eg9Lu3l4nc
+71061,Male,59,0,0,Yes,Govt_job,Urban,70.04,28.89323691,never smoked,yWmT1F9w0X
+32430,Female,4,0,0,No,children,Rural,104.95,28.89323691,Unknown,1OmOxFxUMK
+40870,Female,75,0,0,Yes,Govt_job,Urban,73.89,28.89323691,Unknown,xqwug2syex
+2218,Male,42,0,0,Yes,Private,Rural,107.83,28.89323691,smokes,QFQL8akqzC
+57494,Female,82,1,0,Yes,Self-employed,Urban,107.21,28.89323691,formerly smoked,BkQsttgja7
+1534,Female,61,0,0,Yes,Private,Rural,99.35,28.89323691,smokes,O2NUwvDiRy
+69329,Female,62,0,0,Yes,Private,Rural,203.57,28.89323691,Unknown,nwEeuhzPKg
+33562,Male,71,0,1,Yes,Govt_job,Rural,72.94,28.89323691,formerly smoked,W9kLdc65HW
+47696,Male,44,0,0,Yes,Private,Rural,60.32,28.89323691,never smoked,LhbWcSyz7y
+52236,Female,60,0,0,Yes,Private,Rural,230.78,28.89323691,never smoked,WIJ2X5dNOX
+71669,Male,60,0,0,Yes,Private,Rural,65.16,28.89323691,never smoked,ndvmQ27Dw8
+38724,Female,49,1,0,Yes,Govt_job,Urban,56.37,28.89323691,smokes,Y5H0CkwgfX
+51421,Female,54,0,0,Yes,Private,Rural,65.38,28.89323691,Unknown,2YCufKF285
+18143,Male,79,0,0,Yes,Self-employed,Rural,103.21,28.89323691,formerly smoked,bw3OkrYapL
+35330,Male,30,0,0,Yes,Private,Urban,81.25,28.89323691,smokes,i2vI0kfv3e
+69834,Female,57,0,0,Yes,Govt_job,Rural,87.1,28.89323691,smokes,a3cTalqeWL
+36366,Male,77,0,0,Yes,Govt_job,Urban,64.4,28.89323691,never smoked,R8zO24VU7L
+13111,Female,67,1,0,Yes,Private,Rural,85.48,28.89323691,smokes,zftTxdUFjy
+1825,Male,33,0,0,Yes,Self-employed,Urban,90.68,28.89323691,smokes,Dn3n5SHkTv
+54297,Male,19,0,0,No,Private,Rural,120.46,28.89323691,Unknown,wZHPUhG1O1
+9122,Male,25,0,0,Yes,Private,Urban,89.87,28.89323691,never smoked,DaoIyRu8F8
+38243,Female,37,0,0,Yes,Private,Rural,101.07,28.89323691,Unknown,P5tqX7bzxN
+17198,Female,10,0,0,No,children,Rural,83.37,28.89323691,formerly smoked,wYgHa218nx
+41618,Male,61,0,0,No,Private,Rural,140.07,28.89323691,never smoked,dXTWWdDNuB
+10744,Male,62,0,1,Yes,Govt_job,Rural,73.7,28.89323691,never smoked,MSqPhGXMQR
+121,Female,38,0,0,Yes,Private,Urban,91.44,28.89323691,Unknown,oQXCdDvVo3
+32604,Male,49,0,0,Yes,Self-employed,Rural,215.81,28.89323691,never smoked,MZpcZt1el5
+49883,Female,41,0,0,Yes,Private,Rural,65.4,28.89323691,formerly smoked,GdRfQI2mqX
+68242,Male,56,0,0,Yes,Private,Urban,139.72,28.89323691,never smoked,ThCGcqTvWm
+33726,Female,8,0,0,No,children,Urban,72.81,28.89323691,Unknown,7ZYyh1wugu
+13270,Female,40,0,0,No,Govt_job,Urban,90.21,28.89323691,never smoked,GHGpF8Oq4y
+9160,Female,80,1,0,Yes,Private,Urban,90.77,28.89323691,never smoked,DHhL9T9J6g
+52843,Female,60,1,1,Yes,Private,Urban,220.24,28.89323691,never smoked,1ZDpzBYHVm
+10826,Female,39,0,0,Yes,Self-employed,Urban,82.85,28.89323691,smokes,fWPIUNlq8e
+66270,Female,57,0,0,Yes,Private,Rural,69.4,28.89323691,Unknown,lcxrvxeeOw
+31932,Female,13,0,0,No,children,Urban,76.55,28.89323691,Unknown,EVAPkzWcVF
+13629,Male,1.32,0,0,No,children,Urban,56.11,28.89323691,Unknown,mOcJYBOdGn
+31156,Female,49,0,0,Yes,Private,Urban,105.99,28.89323691,never smoked,PwEYaPArIF
+69643,Male,81,0,0,Yes,Private,Rural,59.93,28.89323691,formerly smoked,Ev8FNcWP9f
+42309,Female,42,0,0,Yes,Private,Urban,73.37,28.89323691,smokes,k8p2p96rXO
+2877,Female,61,0,0,Yes,Private,Urban,115.42,28.89323691,smokes,Pa9mKotwOf
+72178,Female,4,0,0,No,children,Urban,71.25,28.89323691,Unknown,mxXWFYOLNc
+11817,Male,58,0,0,Yes,Govt_job,Urban,160.87,28.89323691,formerly smoked,RJVeDJzE8L
+67032,Male,42,0,0,No,Govt_job,Urban,115.21,28.89323691,Unknown,Dizrxn19m9
+56156,Other,26,0,0,No,Private,Rural,143.33,28.89323691,formerly smoked,kLAu3pvJsi
+39637,Female,20,0,0,No,Private,Rural,147.42,28.89323691,Unknown,sUGFNn2HqM
+53482,Male,32,0,0,No,Self-employed,Rural,56.08,28.89323691,formerly smoked,vARW26Hmle
+51897,Male,36,0,0,Yes,Private,Rural,161,28.89323691,smokes,Cnyq3GxvON
+66435,Female,28,0,0,Yes,Private,Rural,71.97,28.89323691,never smoked,qIHZhZ9Nn5
+3442,Female,79,0,0,No,Self-employed,Rural,82.07,28.89323691,Unknown,OMsS6rB00p
+6032,Male,78,0,0,Yes,Self-employed,Urban,201.58,28.89323691,Unknown,tKF9LndFMR
+69979,Male,73,0,0,Yes,Self-employed,Rural,231.43,28.89323691,smokes,BxajdFvpMN
+2296,Male,78,1,0,Yes,Self-employed,Urban,90.19,28.89323691,Unknown,lxDRbGcVls
+1681,Female,68,0,0,No,Private,Urban,82.85,28.89323691,smokes,NXN08fBv3f
+10523,Male,56,0,0,Yes,Private,Urban,78.93,28.89323691,Unknown,O9Pi1S85uN
+40379,Female,57,0,0,Yes,Private,Rural,98.57,28.89323691,never smoked,eZ6P5WnkhK
+38900,Female,52,0,0,Yes,Private,Urban,68.88,28.89323691,Unknown,CsNS6fEXdQ
+1183,Male,39,0,0,Yes,Private,Rural,84.18,28.89323691,smokes,Y5SS8V36A1
+22964,Male,44,0,0,Yes,Govt_job,Rural,69.23,28.89323691,smokes,EsZ6MLwxJC
+14410,Male,54,0,1,Yes,Govt_job,Urban,90.3,28.89323691,smokes,Gl7jSzQNLd
+4964,Female,72,1,0,Yes,Private,Rural,90.87,28.89323691,never smoked,M8YYBwOEn0
+68408,Male,24,0,0,No,Private,Urban,88.38,28.89323691,smokes,rrDeDrOb0b
+61699,Male,80,0,0,Yes,Private,Rural,94.96,28.89323691,formerly smoked,mK5FmEcCYL
+54177,Female,49,1,0,Yes,Govt_job,Rural,63.16,28.89323691,formerly smoked,lADryrleZ5
+1213,Female,31,0,0,Yes,Self-employed,Urban,87.23,28.89323691,formerly smoked,nAKb6CTi5c
+20391,Female,73,0,0,Yes,Govt_job,Rural,65.93,28.89323691,never smoked,9UfqBTDVul
+69379,Female,64,1,0,Yes,Self-employed,Urban,93.78,28.89323691,never smoked,W2FM2rOhrz
+34778,Male,65,0,0,Yes,Private,Rural,223.9,28.89323691,formerly smoked,A051SXzunL
+70297,Female,36,0,0,Yes,Private,Urban,91.34,28.89323691,never smoked,H10oveKHah
+47776,Female,57,0,0,Yes,Govt_job,Rural,176.78,28.89323691,never smoked,duVgqKG3wq
+53141,Female,25,0,0,No,Private,Rural,67.73,28.89323691,never smoked,EaRVAwamB8
+71597,Female,79,1,0,Yes,Private,Rural,64.44,28.89323691,formerly smoked,3sMIjwjR9i
+56606,Female,78,0,0,Yes,Self-employed,Urban,56.95,28.89323691,Unknown,ZYFdHXvpna
+14877,Male,0.56,0,0,No,children,Rural,127.23,28.89323691,Unknown,gjtuQ98Kx8
+50001,Female,34,0,0,Yes,Govt_job,Rural,86.36,28.89323691,smokes,tJLoYIwTCz
+27034,Female,65,0,0,Yes,Govt_job,Urban,82.72,28.89323691,smokes,3ZfOAjNbzE
+8950,Female,15,0,0,No,Private,Urban,113.57,28.89323691,formerly smoked,sXa594wy3b
+3180,Female,42,0,0,Yes,Govt_job,Urban,88.89,28.89323691,never smoked,ksxCYPAcBS
+23730,Female,75,0,0,Yes,Self-employed,Urban,108.62,28.89323691,Unknown,EiGWcTVfbd
+24074,Female,2,0,0,No,children,Rural,99.75,28.89323691,Unknown,vCsrGn0UBk
+42330,Female,48,0,0,Yes,Private,Rural,73.56,28.89323691,smokes,wiadWKcqfn
+44986,Female,79,0,0,Yes,Self-employed,Urban,78.32,28.89323691,Unknown,hqEAsjs1sw
+21834,Female,36,0,0,Yes,Private,Urban,84.7,28.89323691,never smoked,HnYVs9ShfH
+3984,Female,33,0,0,Yes,Private,Rural,84.13,28.89323691,never smoked,uqA0rgEoAG
+50726,Male,61,0,0,Yes,Private,Rural,140.96,28.89323691,smokes,W9C5Hjx8eS
+29955,Male,0.08,0,0,No,children,Rural,70.33,28.89323691,Unknown,JN3onumocj
+37025,Female,2,0,0,No,children,Urban,114.02,28.89323691,Unknown,2lgMaE7G7F
+32110,Female,2,0,0,No,children,Urban,105.05,28.89323691,Unknown,3pJYB87Psa
+56410,Male,1.88,0,0,No,children,Urban,81.42,28.89323691,Unknown,3DsDR8iIpE
+8168,Female,34,0,0,Yes,Private,Rural,112.54,28.89323691,formerly smoked,UuOYdtIudu
+38560,Male,47,0,0,Yes,Private,Rural,72.2,28.89323691,Unknown,atWHftBeb4
+48129,Female,56,0,0,Yes,Private,Urban,80.08,28.89323691,never smoked,j04Jnaz2D8
+45701,Female,72,0,1,No,Self-employed,Rural,124.38,28.89323691,formerly smoked,qQnV5bXPcB
+50434,Male,38,0,0,Yes,Govt_job,Rural,135.74,28.89323691,formerly smoked,pjFDLfCmxa
+4753,Male,82,0,1,Yes,Self-employed,Urban,228.92,28.89323691,formerly smoked,aDYXGZ0qwv
+51385,Male,61,0,0,Yes,Private,Rural,81.25,28.89323691,smokes,evhPB76aZE
+16109,Male,63,0,0,Yes,Private,Urban,105.52,28.89323691,formerly smoked,clUtrR61Wc
+71099,Female,51,0,0,Yes,Self-employed,Urban,89.74,28.89323691,never smoked,SJwoeWm5MU
+62090,Male,51,0,0,No,Self-employed,Rural,219.17,28.89323691,never smoked,XyUKYFV4AF
+63898,Female,53,1,0,Yes,Private,Urban,240.86,28.89323691,never smoked,NfvwrCuYFW
+13155,Female,67,1,0,Yes,Govt_job,Rural,263.56,28.89323691,never smoked,4KNazpiaLH
+52588,Female,63,0,0,Yes,Private,Rural,85.81,28.89323691,never smoked,oL8UGujQI8
+27916,Male,18,0,0,No,Private,Urban,97.39,28.89323691,never smoked,0bshVTK0Ir
+3003,Female,51,0,0,Yes,Govt_job,Rural,85.59,28.89323691,never smoked,NOJinCFhCM
+19032,Female,15,0,0,No,Private,Rural,79.2,28.89323691,never smoked,8d9cfex1lY
+57288,Female,78,0,0,Yes,Private,Rural,99.84,28.89323691,never smoked,nFAhnQB1vV
+42251,Male,71,1,1,Yes,Self-employed,Rural,67.06,28.89323691,smokes,sQtNbjFDA6
+32563,Male,55,0,0,Yes,Govt_job,Urban,92.59,28.89323691,never smoked,VYfaZgulKG
+49939,Female,54,0,0,Yes,Self-employed,Urban,56.75,28.89323691,never smoked,9Y7SUvPE4N
+62914,Male,62,0,0,Yes,Private,Rural,60.39,28.89323691,Unknown,0lLmI2Rouv
+54101,Female,58,0,0,Yes,Self-employed,Rural,57.57,28.89323691,Unknown,pfCRjsKDdC
+37634,Male,5,0,0,No,children,Urban,60.09,28.89323691,Unknown,Dfjz9XmSU5
+20890,Female,61,0,0,Yes,Private,Rural,79.89,28.89323691,smokes,VDzsI35RzR
+52472,Male,14,0,0,No,children,Urban,74.54,28.89323691,Unknown,THT7tmbaOt
+70833,Female,13,0,0,No,Private,Urban,62.57,28.89323691,Unknown,Nm51rvEisi
+8240,Female,37,0,0,Yes,Private,Urban,100.22,28.89323691,smokes,YvN9TEwXNa
+50216,Male,44,1,0,Yes,Self-employed,Rural,188.13,28.89323691,formerly smoked,W3Z7O1Gzg3
+55455,Male,27,0,0,No,Private,Rural,112.41,28.89323691,never smoked,rxVvZ7zCnq
+53302,Female,24,0,0,Yes,Private,Rural,130,28.89323691,formerly smoked,5Lz9aLxH6L
+59309,Male,18,0,0,No,Self-employed,Urban,74,28.89323691,Unknown,JUh1YiGyaZ
+13173,Male,70,1,0,Yes,Private,Urban,214.77,28.89323691,formerly smoked,bm1y1ElGis
+52579,Female,51,0,0,Yes,Self-employed,Rural,97.25,28.89323691,never smoked,h7fruq58C7
+59451,Male,58,0,0,Yes,Private,Urban,79.95,28.89323691,never smoked,TqpzjvwTAh
+58149,Female,21,0,0,No,Private,Rural,85.86,28.89323691,Unknown,G41hUf136P
+20655,Male,16,0,0,No,Private,Rural,94.96,28.89323691,never smoked,c7fKcZ84BJ
+53897,Female,61,0,0,Yes,Private,Urban,108.18,28.89323691,never smoked,sBtCt6Ippk
+29792,Female,49,0,0,Yes,Private,Rural,85.23,28.89323691,Unknown,LTxC2njz25
+18891,Male,24,0,0,No,Govt_job,Rural,99.65,28.89323691,never smoked,b7OrUg7vPJ
+56755,Male,41,0,0,Yes,Private,Rural,108.71,28.89323691,never smoked,fIz6ToOnhh
+69020,Female,74,0,0,Yes,Private,Urban,83.5,28.89323691,never smoked,dcnWbUkQEg
+15824,Female,67,0,0,Yes,Private,Rural,81.68,28.89323691,never smoked,Um9Vi9fEaI
+298,Female,41,0,0,Yes,Self-employed,Rural,76.66,28.89323691,Unknown,eMxwvkIORJ
+63949,Female,33,0,0,Yes,Govt_job,Urban,75.67,28.89323691,never smoked,VDgk3ZKBc1
+72276,Male,38,0,0,Yes,Private,Urban,86.93,28.89323691,never smoked,g47Bga3ktC
+7964,Male,24,0,0,No,Private,Urban,97.47,28.89323691,formerly smoked,XCC5zGpwpc
+6529,Female,20,0,0,No,Private,Urban,98.55,28.89323691,never smoked,5jaUkSvyKo
+35155,Female,50,0,0,Yes,Self-employed,Urban,69.92,28.89323691,formerly smoked,nyM7Efpuxn
+12906,Female,55,0,0,Yes,Self-employed,Rural,95.32,28.89323691,never smoked,lrH0tMiBHY
+4850,Male,51,0,0,Yes,Private,Rural,112.79,28.89323691,never smoked,gH3hbmj30E
+26076,Female,75,1,0,Yes,Self-employed,Rural,219.82,28.89323691,formerly smoked,uCmLwH9KcK
+54962,Female,27,0,0,No,Private,Urban,82.05,28.89323691,Unknown,LA6LUyGU0A
+28344,Male,34,0,0,Yes,Private,Urban,83.15,28.89323691,Unknown,oLf33TX9JU
+50785,Male,17,0,0,No,Private,Rural,83.26,28.89323691,never smoked,3YPPFdKzQc
+7003,Female,27,0,0,Yes,Private,Rural,111.96,28.89323691,never smoked,icGtVRo24Q
+68447,Female,50,0,0,No,Private,Urban,112.44,28.89323691,Unknown,8B4b7xNs1h
+12117,Male,8,0,0,No,children,Urban,84.68,28.89323691,Unknown,CjsCFPl0en
+40210,Male,78,0,1,Yes,Self-employed,Rural,206.62,28.89323691,formerly smoked,5qExPtdDFT
+7859,Male,34,0,0,Yes,Private,Urban,99.23,28.89323691,smokes,1YC8QTSFTR
+46903,Female,62,0,0,Yes,Private,Urban,56.74,28.89323691,never smoked,4XtcEjJ63M
+61333,Female,78,0,0,No,Self-employed,Rural,68.35,28.89323691,Unknown,O9ZGzTUBmu
+2903,Female,35,0,0,No,Private,Rural,123.83,28.89323691,never smoked,Cdd1NUyqSs
+61475,Female,51,1,0,Yes,Private,Rural,85.84,28.89323691,never smoked,tgcsICibEm
+27608,Female,53,0,0,Yes,Govt_job,Urban,74.64,28.89323691,Unknown,TBOdyNxl8I
+28091,Female,43,0,0,Yes,Govt_job,Urban,85.03,28.89323691,formerly smoked,IQ5iNwkbH4
+8719,Male,12,0,0,No,children,Urban,116.25,28.89323691,formerly smoked,CG5rP9KRhV
+58154,Female,20,0,0,No,Private,Urban,66.55,28.89323691,smokes,Mo2qzOVqxO
+14249,Female,1.32,0,0,No,children,Urban,81.05,28.89323691,Unknown,xX48e9rXxg
+36909,Female,66,0,0,Yes,Self-employed,Rural,66.24,28.89323691,never smoked,QbSvfUnXPB
+63562,Male,7,0,0,No,children,Rural,91.81,28.89323691,Unknown,67uSTP83kk
+44024,Female,14,0,0,No,Private,Rural,118.88,28.89323691,never smoked,HVdSpTgRXl
+6639,Male,4,0,0,No,children,Rural,100.19,28.89323691,Unknown,m4Xj7iLQyQ
+11651,Female,25,0,0,Yes,Private,Rural,81.21,28.89323691,never smoked,vkDzqBnNA1
+4528,Male,45,1,0,No,Private,Rural,85.52,28.89323691,never smoked,b8ps1OUrH6
+25676,Female,7,0,0,No,children,Rural,89.38,28.89323691,Unknown,hRDstrP3Fm
+65894,Female,2,0,0,No,children,Urban,82.3,28.89323691,Unknown,EsvZxbuFHO
+53476,Female,31,0,0,Yes,Private,Urban,90,28.89323691,never smoked,RLxH8n52AJ
+15324,Female,40,0,0,No,Private,Urban,86.1,28.89323691,Unknown,Jhk7tm1pFZ
+1454,Female,42,0,0,No,Private,Urban,84.03,28.89323691,never smoked,9bAf91VOV2
+48652,Female,8,0,0,No,children,Urban,83.55,28.89323691,Unknown,6T1sWrrHIk
+39632,Female,53,0,0,Yes,Private,Urban,209.5,28.89323691,never smoked,5fk8abfFjX
+24202,Male,63,0,0,Yes,Private,Rural,78.23,28.89323691,never smoked,XLHvqcRQmN
+65969,Male,8,0,0,No,children,Rural,121.99,28.89323691,Unknown,EbzYMIpyF0
+34700,Female,56,1,0,No,Self-employed,Urban,87.5,28.89323691,formerly smoked,hO36sbNP6W
+62791,Male,79,1,1,Yes,Self-employed,Rural,205.23,28.89323691,never smoked,O7YLTHBy3L
+59663,Female,28,0,0,No,Private,Urban,107.74,28.89323691,never smoked,Jg172oK2hy
+68631,Female,50,0,0,Yes,Private,Rural,62.32,28.89323691,Unknown,GylOty6AsB
+49900,Male,7,0,0,No,children,Urban,56.32,28.89323691,Unknown,6qPydjgejK
+67438,Female,60,0,0,Yes,Govt_job,Rural,145.94,28.89323691,Unknown,RYGPNUGOLo
+61827,Male,80,0,0,Yes,Self-employed,Rural,196.08,28.89323691,formerly smoked,irNN07o915
+15663,Female,11,0,0,No,children,Urban,76.74,28.89323691,Unknown,LWeggAG044
+63729,Female,19,0,0,No,Private,Urban,65.79,28.89323691,smokes,66mKQexUxU
+11250,Male,78,0,0,Yes,Self-employed,Rural,93.85,28.89323691,formerly smoked,8GuL5DY3z0
+34965,Female,18,0,0,No,Private,Urban,95.87,28.89323691,never smoked,q1iVj9WxkT
+65748,Female,46,0,0,Yes,Private,Urban,180.45,28.89323691,never smoked,y4fXRhKiMt
+2029,Female,40,0,0,Yes,Private,Rural,92.35,28.89323691,never smoked,MKvfKN4lte
+13993,Female,19,0,0,No,Private,Urban,76.57,28.89323691,Unknown,uTFRXZHls4
+365,Female,44,1,0,Yes,Private,Rural,69.48,28.89323691,never smoked,sAwUsuCyeY
+53217,Female,18,0,0,No,Private,Rural,92.71,28.89323691,Unknown,F5TSpL4y8x
+56712,Male,1.64,0,0,No,children,Rural,56.21,28.89323691,Unknown,UmYILEohvg
+4959,Female,5,0,0,No,children,Urban,82.56,28.89323691,Unknown,xdBQdqbvRf
+22155,Female,39,0,0,Yes,Private,Urban,78.24,28.89323691,Unknown,bX0zxhQEdP
+57209,Male,42,0,0,Yes,Govt_job,Rural,68.12,28.89323691,Unknown,5wy2kH7DBE
+58422,Male,43,0,0,Yes,Govt_job,Rural,56.08,28.89323691,Unknown,ntyH2RpWTZ
+52897,Male,35,0,0,No,Private,Urban,93.6,28.89323691,smokes,rNZdi6dW8Y
+45565,Female,40,0,0,Yes,Private,Urban,72.12,28.89323691,never smoked,yMgOzmepSb
+6171,Male,6,0,0,No,children,Urban,90.6,28.89323691,Unknown,tUq0BqzfcG
+64662,Female,23,0,0,No,Private,Rural,58.01,28.89323691,never smoked,NJc8qqKxaz
+37086,Male,17,0,0,No,Private,Rural,60.57,28.89323691,Unknown,GT78wFVJgG
+27854,Female,23,0,0,No,Private,Rural,96.28,28.89323691,never smoked,jrVcG8c59C
+53759,Male,56,0,0,Yes,Self-employed,Urban,122.73,28.89323691,formerly smoked,E5YfrKkibP
+13328,Female,45,0,0,Yes,Private,Rural,106.95,28.89323691,Unknown,6sh3NJ58TZ
+6948,Male,8,0,0,No,children,Urban,91.53,28.89323691,Unknown,z50aMAGizS
+66083,Male,62,0,0,Yes,Private,Rural,145.46,28.89323691,never smoked,tk2Z1hza4P
+21238,Female,43,0,0,Yes,Private,Urban,74.86,28.89323691,never smoked,Ygum65Vs4S
+3062,Female,47,0,0,Yes,Self-employed,Rural,157.77,28.89323691,never smoked,qUzquIu7wx
+39556,Male,50,0,0,Yes,Self-employed,Urban,101.85,28.89323691,smokes,l6ghZvFIZO
+18437,Male,26,0,0,No,Private,Urban,85.92,28.89323691,smokes,itvPbv6pyA
+59540,Female,19,0,0,No,Private,Rural,56.85,28.89323691,never smoked,KLyfSS6MtK
+48871,Female,54,0,0,Yes,Private,Rural,68.6,28.89323691,smokes,7pJaRRDAph
+63420,Male,64,1,0,Yes,Private,Urban,81.68,28.89323691,formerly smoked,Kio14l4Ajt
+43892,Female,73,0,0,Yes,Private,Rural,81.78,28.89323691,never smoked,CfeSud0JBz
+72041,Male,23,0,0,No,Private,Urban,82.53,28.89323691,smokes,7tcqS2hdaO
+56476,Male,36,0,0,Yes,Private,Rural,129.73,28.89323691,never smoked,5NtPouwhwu
+16079,Female,67,0,0,Yes,Private,Urban,100.16,28.89323691,Unknown,99HOZMekDs
+44642,Male,52,0,0,Yes,Govt_job,Urban,93.28,28.89323691,never smoked,2rEjyodfSH
+70693,Female,28,0,1,Yes,Private,Rural,111.27,28.89323691,smokes,4RNIIJ7jO8
+41049,Female,30,0,0,Yes,Private,Rural,124.37,28.89323691,never smoked,c1YrCD3mr8
+37479,Female,54,0,0,Yes,Private,Urban,93.96,28.89323691,smokes,qNCXRd1kuh
+2544,Male,78,0,0,Yes,Private,Urban,208.85,28.89323691,formerly smoked,OEtwoRoxvn
+4077,Male,49,0,0,Yes,Private,Urban,219.7,28.89323691,Unknown,mRzpDHN6pA
+71596,Female,47,0,0,Yes,Private,Urban,67.08,28.89323691,Unknown,uzIXsQOGqA
+19931,Male,66,0,0,Yes,Self-employed,Rural,106.1,28.89323691,smokes,yjIZ4L0mMi
+57302,Female,64,1,0,Yes,Private,Rural,56.13,28.89323691,Unknown,JDHQXupnKn
+21101,Male,71,0,0,Yes,Private,Rural,67.99,28.89323691,never smoked,M08PuZvwW3
+69213,Male,35,0,0,No,Private,Rural,69.54,28.89323691,never smoked,8AdADNuDUd
+52792,Female,39,0,0,Yes,Private,Urban,62.02,28.89323691,smokes,rATiefYEoQ
+27675,Female,7,0,0,No,children,Urban,103.11,28.89323691,Unknown,9EFNbQuZOu
+35463,Male,67,0,0,Yes,Private,Urban,97.34,28.89323691,never smoked,r7bbTFYv1Y
+16876,Female,32,0,0,Yes,Private,Rural,67.1,28.89323691,Unknown,eoeEN6WYsi
+69183,Male,49,0,0,No,Private,Urban,95.79,28.89323691,Unknown,iVw1kL6Gn8
+2313,Female,75,0,1,Yes,Self-employed,Urban,83.88,28.89323691,smokes,z77QncWKKU
+45673,Female,34,0,0,Yes,Private,Rural,60.01,28.89323691,Unknown,LCwmA2ulO5
+1737,Female,16,0,0,No,Private,Rural,86.53,28.89323691,never smoked,BFbuhUclPd
+37608,Female,38,0,0,No,Private,Urban,218.6,28.89323691,formerly smoked,vN0HTDZlQ1
+13870,Female,52,0,0,Yes,Private,Urban,101.3,28.89323691,smokes,rJvIML4SWJ
+55356,Female,80,0,0,Yes,Self-employed,Urban,223.26,28.89323691,never smoked,oEpkZJHnBI
+33185,Male,59,0,0,No,Govt_job,Urban,83.6,28.89323691,formerly smoked,cS6aUiF79m
+48169,Female,61,0,0,Yes,Self-employed,Urban,65.21,28.89323691,Unknown,50oa9VO3Sy
+11192,Female,45,0,0,Yes,Private,Rural,218.1,28.89323691,smokes,KBzd1MOHso
+43615,Female,49,0,0,Yes,Self-employed,Urban,75.15,28.89323691,Unknown,Sr1uIHDOGa
+18134,Male,10,0,0,No,children,Rural,95.8,28.89323691,Unknown,9gQilW7BFO
+68291,Male,76,0,0,Yes,Private,Urban,147.5,28.89323691,Unknown,6b3pNY7Gzb
+6019,Female,57,0,0,Yes,Private,Urban,82.62,28.89323691,never smoked,iEyiPDPDH8
+14399,Female,41,0,0,Yes,Private,Urban,92.14,28.89323691,formerly smoked,YxMzWDAUO0
+8009,Female,72,1,1,Yes,Private,Urban,217.79,28.89323691,formerly smoked,0KUOsCLzlu
+15929,Male,38,0,0,Yes,Govt_job,Rural,98.92,28.89323691,never smoked,1sMsZ4v5vX
+50372,Male,57,0,0,Yes,Private,Rural,233.47,28.89323691,never smoked,aMyM65SF3s
+41181,Male,36,0,0,Yes,Private,Urban,77.26,28.89323691,never smoked,gNwOS9T9om
+49272,Male,59,0,0,Yes,Govt_job,Urban,129.19,28.89323691,never smoked,DaWirAtJQC
+42159,Female,81,1,0,Yes,Self-employed,Urban,181.23,28.89323691,never smoked,Yo49rYAJXR
+58577,Female,38,0,0,Yes,Govt_job,Rural,64.27,28.89323691,never smoked,0cM7OKOnNt
+59916,Female,56,0,0,Yes,Private,Rural,200.98,28.89323691,smokes,7MxUKXoJqX
+44526,Male,58,0,0,Yes,Govt_job,Urban,101.96,28.89323691,never smoked,7JJlcawQ5q
+14414,Female,34,0,0,Yes,Private,Rural,85.79,28.89323691,never smoked,FRqLOhkNDc
+10924,Female,60,0,0,Yes,Private,Rural,87.62,28.89323691,smokes,WrR7nofH8M
+14993,Male,5,0,0,No,children,Rural,67.28,28.89323691,Unknown,04ZObC3bKm
+72512,Female,48,0,0,Yes,Self-employed,Urban,90.38,28.89323691,smokes,2Err7sFx3e
+65379,Male,9,0,0,No,children,Urban,69.52,28.89323691,Unknown,JuylSULMyu
+38014,Male,24,0,0,Yes,Private,Urban,83.1,28.89323691,smokes,CvfMSo58Sn
+26330,Female,69,0,0,Yes,Private,Urban,91.65,28.89323691,formerly smoked,Nc5AuOpO4I
+45622,Female,25,0,0,No,Private,Rural,118.85,28.89323691,smokes,FvLOFEyWwI
+40568,Female,10,0,0,No,children,Urban,82.59,28.89323691,formerly smoked,mBIVPfAxnl
+50206,Female,34,0,0,Yes,Private,Rural,89.31,28.89323691,formerly smoked,0VdnSOoeiz
+7129,Male,3,0,0,No,children,Urban,107.52,28.89323691,Unknown,J8WYXyn9pF
+32023,Male,4,0,0,No,children,Urban,79.16,28.89323691,Unknown,Deq3o2jQQr
+33064,Male,52,0,1,Yes,Private,Urban,87,28.89323691,never smoked,w9Fw3Mskkd
+2109,Female,8,0,0,No,children,Urban,125.14,28.89323691,Unknown,nx3D3WWsTg
+52500,Female,42,0,0,Yes,Govt_job,Urban,59.43,28.89323691,never smoked,QmQUKYlvpy
+25510,Male,82,0,0,Yes,Self-employed,Urban,111.81,28.89323691,formerly smoked,lOnEY9CmTv
+30129,Female,62,0,0,Yes,Govt_job,Urban,163.17,28.89323691,never smoked,bhPm1QEhcN
+39236,Female,56,0,0,No,Self-employed,Urban,128.63,28.89323691,smokes,uazSur1S5b
+43028,Male,66,0,0,Yes,Self-employed,Rural,55.23,28.89323691,Unknown,ZjFOstwokW
+41238,Female,36,0,0,Yes,Private,Urban,72.16,28.89323691,never smoked,0YWBr8KwKz
+37993,Female,36,0,0,Yes,Govt_job,Urban,66.47,28.89323691,never smoked,CNCLopR7x3
+7841,Female,50,0,0,Yes,Private,Urban,91.68,28.89323691,never smoked,ek3Cvh2EC1
+18398,Female,42,0,0,Yes,Private,Rural,108.96,28.89323691,never smoked,zcQPfaqnOU
+52461,Male,57,0,0,Yes,Private,Urban,111.08,28.89323691,never smoked,JlBFAm0NQv
+49509,Female,25,0,0,Yes,Private,Rural,78.5,28.89323691,never smoked,QDT8pB9wie
+44047,Male,37,0,0,Yes,Govt_job,Rural,80.2,28.89323691,never smoked,6c7VWdn91B
+34184,Female,2,0,0,No,children,Rural,76.52,28.89323691,Unknown,QlT47PFJaL
+28011,Male,39,1,0,Yes,Private,Rural,197.36,28.89323691,Unknown,Fr77VgXyMu
+26062,Male,49,0,0,Yes,Private,Rural,78.04,28.89323691,never smoked,KsbqqaiGPS
+47410,Female,14,0,0,No,children,Rural,111.76,28.89323691,Unknown,bXtW7EviMz
+45563,Female,72,0,1,Yes,Self-employed,Urban,142.63,28.89323691,smokes,JBSwZHmuLM
+19907,Female,52,0,0,Yes,Private,Rural,97.05,28.89323691,Unknown,PifOCWl9o3
+51651,Male,46,0,0,Yes,Private,Rural,114.46,28.89323691,formerly smoked,ydBC90iyKB
+71057,Female,54,0,0,Yes,Private,Rural,70.19,28.89323691,smokes,3xNRTNaZ15
+12834,Male,45,0,0,Yes,Private,Urban,115.52,28.89323691,formerly smoked,1TmhM0o9Xa
+5294,Female,20,0,0,Yes,Private,Rural,92.74,28.89323691,Unknown,W8Xuo4V5CI
+15062,Male,40,0,0,Yes,Govt_job,Urban,82.46,28.89323691,smokes,8Lfa6HfQwo
+31795,Male,61,0,0,Yes,Self-employed,Urban,73.24,28.89323691,never smoked,CStPOorLZI
+47113,Female,67,0,0,Yes,Self-employed,Rural,110.42,28.89323691,never smoked,NE5eqdc10S
+59126,Female,27,0,0,No,Private,Urban,126.09,28.89323691,Unknown,5rdLqvnr23
+31697,Female,34,0,0,Yes,Private,Urban,76.42,28.89323691,smokes,8w5ULHwBKv
+23238,Male,53,0,1,Yes,Private,Rural,95.23,28.89323691,smokes,3ilpbqDAxQ
+63404,Female,44,0,0,Yes,Private,Rural,87.71,28.89323691,formerly smoked,BnakCfojRI
+23194,Male,32,1,0,No,Private,Rural,74.43,28.89323691,Unknown,IdaWgjUYRc
+68020,Male,47,0,0,Yes,Private,Urban,111.84,28.89323691,Unknown,RmxWAOlerW
+51476,Male,48,0,0,Yes,Private,Urban,78.85,28.89323691,never smoked,g3XoWhbIrB
+49762,Female,24,0,0,No,Private,Rural,123.89,28.89323691,smokes,G4E3OUfvWt
+64670,Female,55,0,0,Yes,Govt_job,Urban,71.79,28.89323691,formerly smoked,R5QSDd37mP
+64931,Male,37,0,0,Yes,Private,Rural,131.05,28.89323691,never smoked,WPQSaMIWJG
+27416,Female,34,0,0,Yes,Private,Rural,86.92,28.89323691,Unknown,CmWHXegh9h
+7538,Female,55,0,0,Yes,Self-employed,Rural,94.75,28.89323691,smokes,rqsXGyFzaZ
+63043,Female,27,0,0,No,Private,Urban,61.8,28.89323691,formerly smoked,JXS2NfmsVX
+26884,Female,72,0,0,Yes,Self-employed,Urban,103.78,28.89323691,formerly smoked,FrfiRrUF3C
+14553,Male,7,0,0,No,children,Urban,76.63,28.89323691,Unknown,CxQlnETKqR
+24854,Female,24,0,0,No,Self-employed,Urban,79.42,28.89323691,never smoked,oA8HvdE0re
+29267,Male,25,0,0,No,Private,Rural,229.94,28.89323691,never smoked,2YaUzH5aA2
+61384,Male,81,1,0,Yes,Private,Urban,117.77,28.89323691,never smoked,ayY1iyDMEK
+63333,Female,32,0,0,Yes,Self-employed,Urban,110.33,28.89323691,smokes,uBvACq3gLY
+50141,Female,5,0,0,No,children,Urban,91.3,28.89323691,Unknown,O1fp9q7rK9
+12963,Female,29,0,0,No,Self-employed,Rural,67.56,28.89323691,Unknown,4wOSLnRC2Y
+26025,Female,45,0,0,Yes,Govt_job,Urban,103.22,28.89323691,never smoked,RYcnK0nKJI
+52361,Male,69,1,1,Yes,Private,Urban,78.11,28.89323691,formerly smoked,LQr4xQm27u
+34026,Female,60,0,0,Yes,Private,Rural,207.84,28.89323691,never smoked,AO21gA83C5
+32610,Female,11,0,0,No,children,Urban,94.89,28.89323691,never smoked,SJbM4w4gY7
+53219,Male,47,0,0,Yes,Private,Urban,63.98,28.89323691,smokes,Mh20bElj8Y
+30002,Male,44,1,0,Yes,Self-employed,Rural,83.59,28.89323691,never smoked,nxi36OnA6P
+3013,Female,79,0,0,Yes,Self-employed,Rural,83.7,28.89323691,never smoked,xppJ4dgXYD
+6390,Female,12,0,0,No,children,Rural,73.99,28.89323691,Unknown,iICo6AUSnZ
+49955,Male,43,0,0,No,Private,Urban,78.98,28.89323691,formerly smoked,rGVbswJEH0
+71515,Female,66,0,0,Yes,Private,Rural,200.91,28.89323691,never smoked,zQ8t5FIeay
+49930,Female,68,0,0,Yes,Private,Rural,236.04,28.89323691,never smoked,s66MP9HaGK
+40705,Female,47,0,0,Yes,Self-employed,Rural,66.16,28.89323691,never smoked,9KAirChG6K
+8964,Female,34,0,0,No,Private,Rural,94.37,28.89323691,never smoked,KArFu9aOWB
+38980,Male,61,0,0,Yes,Govt_job,Urban,107.33,28.89323691,formerly smoked,YO5O9n1aNW
+64416,Female,52,0,0,Yes,Govt_job,Rural,62.66,28.89323691,Unknown,KmsbL3UOFA
+62296,Female,44,0,0,Yes,Govt_job,Rural,108.38,28.89323691,Unknown,Xn0wYakgOM
+51329,Female,48,0,0,Yes,Private,Rural,68.01,28.89323691,never smoked,kVKKSroHpz
+8553,Female,58,0,0,Yes,Govt_job,Rural,195.74,28.89323691,Unknown,s8wjdCyPMV
+54127,Female,40,0,0,Yes,Self-employed,Urban,106.76,28.89323691,formerly smoked,VlqWFdS3oh
+63478,Female,41,0,0,Yes,Private,Urban,76.34,28.89323691,Unknown,sqh6TYZdmI
+10321,Female,22,0,0,Yes,Private,Rural,73.94,28.89323691,Unknown,BXzydPyL5c
+56277,Female,38,0,0,Yes,Private,Rural,83.8,28.89323691,smokes,bbnNFRwl5P
+22880,Female,19,0,0,No,Private,Urban,125.43,28.89323691,Unknown,rUVPB0WgER
+49277,Female,34,0,0,No,Private,Urban,70.87,28.89323691,formerly smoked,rsIgUXqwsA
+711,Male,81,0,0,Yes,Private,Rural,92.96,28.89323691,never smoked,RbBi9i1wny
+13237,Male,57,0,1,Yes,Self-employed,Urban,112.37,28.89323691,never smoked,NhP38FIptg
+61684,Female,38,0,0,Yes,Private,Urban,151.26,28.89323691,never smoked,aS51PYwnbK
+11382,Male,18,0,0,No,Private,Rural,98.07,28.89323691,never smoked,CbWSb4kSyz
+61667,Female,61,0,0,Yes,Private,Rural,144.14,28.89323691,never smoked,OtN7E6YVtZ
+46079,Male,31,0,0,No,Private,Urban,78.8,28.89323691,smokes,mXAHJVd5X7
+7871,Female,40,0,0,Yes,Private,Urban,86.78,28.89323691,smokes,YDp5rBKNAl
+16617,Female,63,1,0,Yes,Govt_job,Urban,192.5,28.89323691,never smoked,vn5Q89OL5n
+39796,Male,41,0,0,No,Self-employed,Rural,60.73,28.89323691,never smoked,lV6zuZneRa
+12345,Male,11,0,0,No,children,Urban,73.18,28.89323691,never smoked,4GPzXGGMgW
+65636,Male,55,0,0,Yes,Private,Urban,82.26,28.89323691,Unknown,raeQoScVef
+41715,Female,79,1,0,Yes,Self-employed,Rural,74,28.89323691,never smoked,eme6bmYCvS
+38617,Male,28,0,0,Yes,Self-employed,Urban,73.98,28.89323691,never smoked,jlmcGX71Zp
+47144,Female,74,0,0,Yes,Self-employed,Urban,88.62,28.89323691,formerly smoked,rqq5tDS3RG
+65103,Female,59,0,0,Yes,Private,Urban,81.51,28.89323691,formerly smoked,vDLKHpeBPR
+41654,Male,3,0,0,No,children,Rural,110.2,28.89323691,Unknown,myUGCe4wFX
+57870,Male,54,0,0,Yes,Private,Rural,89.41,28.89323691,smokes,cl0LEDma1G
+8623,Female,3,0,0,No,children,Urban,78.79,28.89323691,Unknown,2HMWWeS8bO
+22151,Female,28,0,0,No,Govt_job,Rural,77.99,28.89323691,smokes,gtqoh9X3Eo
+60675,Female,48,1,0,Yes,Govt_job,Rural,221.08,28.89323691,never smoked,k9NO9jt2Vf
+5170,Male,42,0,0,Yes,Govt_job,Rural,67.97,28.89323691,Unknown,DqFacW1Lxn
+34045,Female,8,0,0,No,children,Urban,87.15,28.89323691,Unknown,HOSUiniJ8t
+13598,Male,60,0,0,Yes,Self-employed,Urban,227.23,28.89323691,formerly smoked,dk3Oa4aV8v
+46048,Male,60,0,0,Yes,Govt_job,Rural,203.27,28.89323691,never smoked,aJD9bZgYu3
+24163,Female,12,0,0,No,children,Rural,116.04,28.89323691,Unknown,MPgEcKWYgs
+14789,Female,62,0,0,Yes,Private,Rural,117.63,28.89323691,formerly smoked,KSabGHuU3y
+59908,Female,11,0,0,No,children,Rural,121.15,28.89323691,Unknown,ZnL2YFvGve
+70615,Female,56,0,0,Yes,Govt_job,Urban,179.14,28.89323691,Unknown,bIcJ6I1JAz
+44799,Female,32,0,0,Yes,Private,Rural,66.3,28.89323691,never smoked,EngPvnrRQ1
+33102,Male,10,0,0,No,children,Rural,69.2,28.89323691,formerly smoked,i2Y5rDTJc9
+18283,Female,51,0,0,Yes,Govt_job,Urban,81.38,28.89323691,smokes,3BZL0UGsl0
+24106,Female,33,0,0,Yes,Private,Rural,84.68,28.89323691,formerly smoked,tENNCu5QLQ
+32126,Female,56,0,1,Yes,Private,Urban,91.89,28.89323691,smokes,ixcVptdlhO
+40887,Male,16,0,0,No,children,Urban,135.82,28.89323691,never smoked,ybp27DZ9ss
+29764,Female,1.8,0,0,No,children,Rural,96.62,28.89323691,Unknown,vqL3MiWTCl
+25476,Female,52,0,0,Yes,Private,Urban,83.84,28.89323691,Unknown,e4R0D6d5IG
+9394,Male,11,0,0,No,children,Rural,92.24,28.89323691,Unknown,BQCi7iHP9t
+36210,Female,16,0,0,No,Private,Rural,112.7,28.89323691,never smoked,NYdfoN2XFN
+37192,Female,40,0,0,Yes,Private,Urban,72.99,28.89323691,Unknown,kIqfOFxdtz
+37515,Female,46,0,0,Yes,Govt_job,Rural,76.43,28.89323691,Unknown,bcTfL0UXRz
+25763,Female,23,0,0,No,Private,Urban,98.66,28.89323691,Unknown,Qp8gRc6fIA
+16566,Male,9,0,0,No,children,Urban,75.84,28.89323691,Unknown,wNRlOhVSGM
+51958,Female,62,1,0,No,Private,Urban,199.78,28.89323691,Unknown,Hf0NNztLNc
+45285,Male,37,0,0,Yes,Private,Urban,176.42,28.89323691,Unknown,XWVGjgprsu
+6576,Female,33,0,0,Yes,Private,Urban,84.48,28.89323691,formerly smoked,JQDiPDRcgZ
+23765,Female,56,0,0,Yes,Govt_job,Rural,244.3,28.89323691,never smoked,xdmas8pkDj
+46691,Male,16,0,0,No,children,Urban,140.1,28.89323691,never smoked,J21AQso6w4
+42841,Male,59,0,0,Yes,Private,Rural,69.37,28.89323691,formerly smoked,5iYnL2iOmp
+51889,Female,40,0,0,Yes,Private,Urban,58.64,28.89323691,never smoked,ENt5Jf1EvD
+45530,Female,19,0,0,No,Private,Urban,89.3,28.89323691,never smoked,9YVGkNH0KN
+60226,Female,35,0,0,Yes,Private,Urban,76,28.89323691,Unknown,tCBFSAqnjc
+33051,Male,28,0,0,No,Private,Urban,86.24,28.89323691,Unknown,ZxgerIUHWH
+37668,Male,25,0,0,Yes,Govt_job,Urban,166.38,28.89323691,never smoked,D1bPRMH7y2
+72289,Female,44,0,0,Yes,Private,Rural,68.42,28.89323691,smokes,H8SQ55oc2o
+30433,Male,77,0,0,Yes,Private,Urban,94.68,28.89323691,Unknown,dCph8WLisw
+44233,Female,45,0,0,Yes,Govt_job,Rural,84.99,28.89323691,Unknown,KDtyNUZHfM
+7564,Male,70,0,0,Yes,Private,Rural,90.3,28.89323691,formerly smoked,Qv5GzXfIV4
+37507,Female,32,0,0,No,Private,Rural,68.72,28.89323691,never smoked,R7mfgnJ6af
+29078,Male,39,0,0,Yes,Govt_job,Rural,73.07,28.89323691,smokes,rpuviTSiMG
+15387,Male,19,0,0,No,Private,Rural,79.6,28.89323691,Unknown,3QqyB29Z4l
+49833,Female,42,0,0,Yes,Govt_job,Rural,112.98,28.89323691,formerly smoked,crEcbFiEDF
+57043,Female,66,0,0,Yes,Self-employed,Urban,102.73,28.89323691,formerly smoked,pbPf4bFCFk
+29172,Female,68,0,0,Yes,Self-employed,Rural,80.63,28.89323691,never smoked,OUMVot4i6b
+49894,Female,78,1,1,Yes,Private,Rural,206.53,28.89323691,never smoked,4J0rJ9QxoS
+63022,Female,59,0,0,Yes,Self-employed,Urban,88.1,28.89323691,never smoked,sCcBMZYEfx
+6924,Female,32,0,0,Yes,Private,Rural,102.87,28.89323691,smokes,9Mieg8Sn2N
+25878,Male,55,0,0,Yes,Self-employed,Rural,97.68,28.89323691,formerly smoked,qevImShvFf
+31113,Female,1.16,0,0,No,children,Urban,86,28.89323691,Unknown,ZsnxWucUr8
+66590,Female,43,0,0,Yes,Self-employed,Urban,67.5,28.89323691,formerly smoked,dVgJpk3bA7
+23911,Female,39,0,0,No,Private,Rural,89.57,28.89323691,never smoked,Aa8BYPtqMA
+44647,Male,62,0,0,No,Govt_job,Rural,75.07,28.89323691,never smoked,82jjDKoSvO
+2044,Female,70,0,1,Yes,Self-employed,Rural,65.68,28.89323691,Unknown,QN3W7eDjfq
+63467,Male,9,0,0,No,children,Urban,150,28.89323691,Unknown,roMwY0p0BM
+5387,Female,82,0,0,No,Private,Rural,96.98,28.89323691,never smoked,OddkA8C1RU
+68417,Female,19,0,0,No,Private,Rural,66.7,28.89323691,never smoked,mlnhuLCipU
+54395,Female,78,1,0,Yes,Self-employed,Rural,152.38,28.89323691,never smoked,lqgraYIS7H
+49620,Male,75,0,0,Yes,Private,Rural,75.47,28.89323691,formerly smoked,1gMbKww3GI
+52882,Female,60,0,0,Yes,Govt_job,Rural,111.79,28.89323691,smokes,ch3TMKLQIE
+808,Female,16,0,0,No,Private,Rural,87.54,28.89323691,never smoked,tXw9aYjyFR
+41600,Male,52,0,0,Yes,Private,Rural,67.92,28.89323691,never smoked,MDavn3Ao6E
+44655,Female,34,0,0,Yes,Private,Rural,70.53,28.89323691,never smoked,KKxraJtFvl
+50975,Male,49,0,0,Yes,Private,Rural,62.64,28.89323691,never smoked,LkNUKdoagQ
+49179,Male,10,0,0,No,children,Rural,84.81,28.89323691,never smoked,bkg19arK2q
+12037,Female,73,0,0,Yes,Self-employed,Rural,77.29,28.89323691,never smoked,g7WdokIJ4Q
+10119,Male,79,0,0,Yes,Private,Rural,69.34,28.89323691,never smoked,pwWmnjQyFq
+59049,Female,17,0,0,No,Private,Rural,120.58,28.89323691,never smoked,Pfiv8jFqnl
+26305,Male,29,0,0,No,Self-employed,Rural,96.77,28.89323691,formerly smoked,A8SEaqtJSg
+1989,Male,37,0,0,Yes,Private,Rural,107.06,28.89323691,smokes,JmurZDdlE9
+71784,Male,17,0,0,No,Private,Rural,63.82,28.89323691,smokes,E5LPUTJ8QH
+57979,Male,8,0,0,No,children,Rural,108.06,28.89323691,Unknown,ih4MlRh97U
+7230,Male,48,0,0,Yes,Govt_job,Rural,76.58,28.89323691,never smoked,K8eYijFTSc
+33087,Female,10,0,0,No,children,Urban,109.3,28.89323691,Unknown,9GRqVrY8xi
+37029,Male,5,0,0,No,children,Rural,97.64,28.89323691,Unknown,b7BRcwGBxJ
+37865,Male,53,0,0,Yes,Private,Urban,142.64,28.89323691,smokes,RHCGeObgyR
+4607,Female,49,0,0,Yes,Self-employed,Urban,112.31,28.89323691,Unknown,6hxb9L2b6m
+14918,Female,41,0,0,Yes,Private,Urban,65.67,28.89323691,smokes,3yXizPAdKT
+4795,Female,31,0,0,No,Private,Rural,90.29,28.89323691,Unknown,7jyCrb2jnF
+7581,Male,4,0,0,No,children,Urban,81.87,28.89323691,Unknown,vmyVz21eAh
+25942,Female,4,0,0,No,children,Urban,72.49,28.89323691,Unknown,NBII3955uy
+27801,Female,34,0,0,Yes,Private,Urban,113.26,28.89323691,never smoked,D3w1p7co8B
+15593,Female,7,0,0,No,children,Urban,128.17,28.89323691,Unknown,YWcsGOXA3t
+27922,Male,32,0,0,Yes,Private,Rural,102.13,28.89323691,never smoked,R3rGVDoijo
+54162,Male,43,0,0,Yes,Private,Rural,66.22,28.89323691,Unknown,38HmrZ0QBL
+70396,Female,1.08,0,0,No,children,Urban,109.33,28.89323691,Unknown,ztZJer7fXa
+45163,Female,47,0,0,Yes,Private,Urban,99.36,28.89323691,smokes,DiuL4rMVmA
+57254,Female,57,0,0,Yes,Private,Rural,135.63,28.89323691,formerly smoked,OFJKFy88fX
+32617,Male,3,0,0,No,children,Urban,81.88,28.89323691,Unknown,tApjgTiV9G
+22147,Female,74,0,0,Yes,Private,Urban,203.01,28.89323691,never smoked,UfBwjvIPXG
+19165,Male,33,0,0,Yes,Private,Urban,83.12,28.89323691,Unknown,jQ4kUAwS2N
+22013,Female,17,0,0,No,Private,Rural,105.91,28.89323691,never smoked,R5ynyg1jKh
+18636,Female,26,0,0,Yes,Govt_job,Urban,72.56,28.89323691,never smoked,QxJpu7ePHz
+57757,Female,77,0,0,Yes,Self-employed,Rural,59.91,28.89323691,never smoked,y0AN23z9lg
+54795,Female,12,0,0,No,children,Rural,132.85,28.89323691,never smoked,Ye2Kge722X
+65333,Female,31,0,0,Yes,Private,Rural,96.03,28.89323691,Unknown,wQ0MUm7KX0
+72696,Female,53,0,0,Yes,Private,Urban,70.51,28.89323691,never smoked,0rmD9af051
+37622,Female,0.32,0,0,No,children,Urban,108.63,28.89323691,Unknown,8ef1QGPsjo
+61528,Female,45,0,0,Yes,Govt_job,Urban,73.71,28.89323691,never smoked,GFKkJPVmRr
+21292,Male,38,0,0,Yes,Private,Rural,111.33,28.89323691,never smoked,VssHpF97Se
+25982,Male,24,0,0,No,Private,Rural,91.21,28.89323691,formerly smoked,cXmsXZqPaw
+9731,Male,13,0,0,No,children,Urban,87.98,28.89323691,Unknown,mrKcvSCSfD
+24009,Male,4,0,0,No,children,Urban,94.23,28.89323691,Unknown,bkCt5XDk9c
+66650,Female,17,0,0,No,Private,Urban,68.86,28.89323691,never smoked,K4ApDSZyWl
+59945,Female,23,0,0,No,Private,Urban,132.88,28.89323691,never smoked,xS3y9vF4fh
+68094,Female,46,0,0,Yes,Private,Rural,124.92,28.89323691,Unknown,hYYKabAnTk
+20634,Female,11,0,0,No,children,Urban,92.65,28.89323691,never smoked,Y5jJTdlSwO
+45160,Male,3,0,0,No,children,Rural,78.24,28.89323691,Unknown,xYeAk8rMhp
+30525,Female,79,0,0,Yes,Govt_job,Urban,95.42,28.89323691,formerly smoked,87TkejJhVV
+21743,Male,4,0,0,No,children,Urban,85.88,28.89323691,Unknown,RmrDiLOnKY
+64652,Female,44,0,0,Yes,Private,Rural,56.85,28.89323691,never smoked,ni1gTwa9X8
+14189,Male,18,0,0,No,Private,Rural,83.37,28.89323691,Unknown,vyFQZII3gZ
+49929,Male,20,0,0,No,Private,Rural,124.66,28.89323691,never smoked,qXYqDodzBb
+23026,Female,48,0,0,Yes,Private,Rural,99.07,28.89323691,never smoked,cMRar9HLTi
+50140,Female,44,0,0,Yes,Govt_job,Rural,133.24,28.89323691,smokes,JJRod2ncAX
+36837,Female,61,0,0,Yes,Self-employed,Urban,69.88,28.89323691,never smoked,XJ551LFGkf
+57333,Female,58,0,0,Yes,Govt_job,Rural,69.12,28.89323691,Unknown,wBLuolUklO
+28335,Male,21,0,0,Yes,Private,Rural,77.42,28.89323691,never smoked,RkhzzDkocT
+19692,Male,38,0,0,No,Private,Rural,112.39,28.89323691,Unknown,sskV18qh3C
+19801,Female,44,0,0,Yes,Private,Rural,98.3,28.89323691,never smoked,nzaU5h576V
+28788,Male,40,0,0,Yes,Private,Urban,191.15,28.89323691,smokes,WmonJOOzC6
+43496,Female,46,0,0,Yes,Govt_job,Urban,55.84,28.89323691,never smoked,DEla0Kr8Om
+52677,Female,47,0,0,Yes,Private,Urban,84.04,28.89323691,never smoked,4KUHOCNgZg
+68967,Male,39,0,0,Yes,Private,Urban,179.38,28.89323691,Unknown,TrsfFr3VQO
+49598,Male,80,0,0,Yes,Self-employed,Urban,120.03,28.89323691,formerly smoked,YPxu7gYZc4
+63997,Male,70,0,0,Yes,Private,Urban,102.5,28.89323691,Unknown,EL59YGRWSx
+39935,Female,34,0,0,Yes,Private,Rural,174.37,28.89323691,never smoked,gI3F0FOZaL
+37680,Male,55,0,0,Yes,Govt_job,Rural,108.35,28.89323691,formerly smoked,NQF8eenhy8
+53525,Female,72,0,0,Yes,Private,Urban,83.89,28.89323691,formerly smoked,w1ZxtDpUWO
+26214,Female,63,0,0,Yes,Self-employed,Rural,75.93,28.89323691,formerly smoked,eQ2rY3pYKI
+6369,Male,59,1,0,Yes,Private,Rural,95.05,28.89323691,never smoked,QwiPuPJthg
+68398,Male,82,1,0,Yes,Self-employed,Rural,71.97,28.89323691,never smoked,vDtV1aUu5n
+45010,Female,57,0,0,Yes,Private,Rural,77.93,28.89323691,never smoked,kyk2uZ95yB
+18234,Female,80,1,0,Yes,Private,Urban,83.75,28.89323691,never smoked,t5P3fv2xxM
+19723,Female,35,0,0,Yes,Self-employed,Rural,82.99,28.89323691,never smoked,HRZdscxAfZ
+44679,Female,44,0,0,Yes,Govt_job,Urban,85.28,28.89323691,Unknown,FwjRvVuW3u

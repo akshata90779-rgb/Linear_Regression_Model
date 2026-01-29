@@ -1,0 +1,29 @@
+# Blood Glucose Level Analysis
+
+# What This Task Is About
+This task aims to understand whether basic health indicators such as age, BMI, and smoking status can be used to predict a person’s blood glucose level.
+
+# Challenge in the Data
+Blood glucose levels are influenced by many factors that are not present in the dataset, such as diet, physical activity, diabetes status, medication, and genetics.
+
+As a result, people with similar age, BMI, and smoking habits can still have very different glucose levels.
+
+# Modeling Decision
+- A Linear Regression model was used as a baseline approach to explore linear relationships between the features and glucose levels.
+
+# How the Model Was Evaluated
+The model was evaluated using standard regression metrics.
+
+| Metric | Result |
+|------|------|
+| R-squared (R²) | 0.0357 |
+| RMSE | 37.59 |
+
+# Why the Performance Is Low
+- The selected features explain only a small portion of glucose variability.
+- The relationship between health factors and glucose is non-linear.
+- Real-world medical data contains significant natural variability and noise.
+
+# Key Takeaway
+The low predictive performance reflects data limitations rather than modeling errors. This task highlights the difficulty of predicting complex medical outcomes using limited, high-level features.
+
